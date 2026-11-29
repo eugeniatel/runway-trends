@@ -1,0 +1,538 @@
+{
+  "id": "margiela-ss27",
+  "house": "Maison Margiela",
+  "line": "Mainline ready-to-wear",
+  "season": "SS27",
+  "shown": "2026-09-29",
+  "expected": 62,
+  "source": "https://www.maisonmargiela.com/en-us/mm-brand-show-ss27.html",
+  "credit": "Isidore Montag / Gorunway.com via Vogue Runway",
+  "claims": [
+    {
+      "speaker": "Maison Margiela",
+      "scope": "collection",
+      "summary": "The house connects structured tailoring with draping and explores the contrast between hard and soft forms.",
+      "url": "https://www.maisonmargiela.com/en-us/mm-brand-show-ss27.html"
+    }
+  ],
+  "looks": [
+    {
+      "number": 1,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#1",
+      "image": "https://assets.vogue.com/photos/6abd36f527313536e8eb225b/master/w_360,c_limit/00001-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat"
+      ]
+    },
+    {
+      "number": 2,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#2",
+      "image": "https://assets.vogue.com/photos/6abd36f5275aa055705379fd/master/w_360,c_limit/00002-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket"
+      ]
+    },
+    {
+      "number": 3,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#3",
+      "image": "https://assets.vogue.com/photos/6abd36f5c2e31ab44e4833ec/master/w_360,c_limit/00003-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "bag"
+      ]
+    },
+    {
+      "number": 4,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#4",
+      "image": "https://assets.vogue.com/photos/6abd36fe5ec81939e2ba6993/master/w_360,c_limit/00004-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket",
+        "trousers",
+        "bag"
+      ]
+    },
+    {
+      "number": 5,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#5",
+      "image": "https://assets.vogue.com/photos/6abd36fee597f65a779773cd/master/w_360,c_limit/00005-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "skirt"
+      ]
+    },
+    {
+      "number": 6,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#6",
+      "image": "https://assets.vogue.com/photos/6abd36fe220d415209513381/master/w_360,c_limit/00006-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "bag"
+      ]
+    },
+    {
+      "number": 7,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#7",
+      "image": "https://assets.vogue.com/photos/6abd3705e216206029f7fdbc/master/w_360,c_limit/00007-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": []
+    },
+    {
+      "number": 8,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#8",
+      "image": "https://assets.vogue.com/photos/6abd370673a1f56b06a252d3/master/w_360,c_limit/00008-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": []
+    },
+    {
+      "number": 9,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#9",
+      "image": "https://assets.vogue.com/photos/6abd3706fe1c8d1c8ffe3030/master/w_360,c_limit/00009-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat"
+      ]
+    },
+    {
+      "number": 10,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#10",
+      "image": "https://assets.vogue.com/photos/6abd370d471c189650aba608/master/w_360,c_limit/00010-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "trousers"
+      ]
+    },
+    {
+      "number": 11,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#11",
+      "image": "https://assets.vogue.com/photos/6abd370ebb05aa2abfbcc5c1/master/w_360,c_limit/00011-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket"
+      ]
+    },
+    {
+      "number": 12,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#12",
+      "image": "https://assets.vogue.com/photos/6abd370e025499d520151903/master/w_360,c_limit/00012-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "trousers",
+        "dress"
+      ]
+    },
+    {
+      "number": 13,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#13",
+      "image": "https://assets.vogue.com/photos/6abd3713e7f2cb6feb1821d0/master/w_360,c_limit/00013-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat"
+      ]
+    },
+    {
+      "number": 14,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#14",
+      "image": "https://assets.vogue.com/photos/6abd37161c504b5592bbbb6a/master/w_360,c_limit/00014-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket"
+      ]
+    },
+    {
+      "number": 15,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#15",
+      "image": "https://assets.vogue.com/photos/6abd3716235e75f89f6a4b6a/master/w_360,c_limit/00015-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket"
+      ]
+    },
+    {
+      "number": 16,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#16",
+      "image": "https://assets.vogue.com/photos/6abd3719bf51697cc014fff0/master/w_360,c_limit/00016-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket",
+        "trousers"
+      ]
+    },
+    {
+      "number": 17,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#17",
+      "image": "https://assets.vogue.com/photos/6abd371ebc07b40aea320b23/master/w_360,c_limit/00017-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "trousers"
+      ]
+    },
+    {
+      "number": 18,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#18",
+      "image": "https://assets.vogue.com/photos/6abd371e761dd063537820c9/master/w_360,c_limit/00018-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket",
+        "trousers"
+      ]
+    },
+    {
+      "number": 19,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#19",
+      "image": "https://assets.vogue.com/photos/6abd3720761dd063537820cf/master/w_360,c_limit/00019-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "dress"
+      ]
+    },
+    {
+      "number": 20,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#20",
+      "image": "https://assets.vogue.com/photos/6abd372673a1f56b06a252d9/master/w_360,c_limit/00020-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket",
+        "trousers"
+      ]
+    },
+    {
+      "number": 21,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#21",
+      "image": "https://assets.vogue.com/photos/6abd372745853066432069ee/master/w_360,c_limit/00021-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": []
+    },
+    {
+      "number": 22,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#22",
+      "image": "https://assets.vogue.com/photos/6abd372736e760356e2d0fc4/master/w_360,c_limit/00022-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "skirt"
+      ]
+    },
+    {
+      "number": 23,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#23",
+      "image": "https://assets.vogue.com/photos/6abd372e0f01d01a2f095632/master/w_360,c_limit/00023-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": []
+    },
+    {
+      "number": 24,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#24",
+      "image": "https://assets.vogue.com/photos/6abd372f35eada8d4b79e2ef/master/w_360,c_limit/00024-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket"
+      ]
+    },
+    {
+      "number": 25,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#25",
+      "image": "https://assets.vogue.com/photos/6abd372e9404cb7496a23798/master/w_360,c_limit/00025-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": []
+    },
+    {
+      "number": 26,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#26",
+      "image": "https://assets.vogue.com/photos/6abd37367ba08acfc6dcb3d6/master/w_360,c_limit/00026-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "trousers"
+      ]
+    },
+    {
+      "number": 27,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#27",
+      "image": "https://assets.vogue.com/photos/6abd37371f7bf1fbb9aa4fe4/master/w_360,c_limit/00027-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "dress"
+      ]
+    },
+    {
+      "number": 28,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#28",
+      "image": "https://assets.vogue.com/photos/6abd37375a78a31598bd290a/master/w_360,c_limit/00028-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "bag"
+      ]
+    },
+    {
+      "number": 29,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#29",
+      "image": "https://assets.vogue.com/photos/6abd3739f9738e0539fa8464/master/w_360,c_limit/00029-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": []
+    },
+    {
+      "number": 30,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#30",
+      "image": "https://assets.vogue.com/photos/6abd3739ca6e2fbf27ff6f34/master/w_360,c_limit/00030-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": []
+    },
+    {
+      "number": 31,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#31",
+      "image": "https://assets.vogue.com/photos/6abd373ab51ae59f7bc4bc28/master/w_360,c_limit/00031-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket",
+        "trousers",
+        "bag"
+      ]
+    },
+    {
+      "number": 32,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#32",
+      "image": "https://assets.vogue.com/photos/6abd373ce7f2cb6feb1821d6/master/w_360,c_limit/00032-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "bag",
+        "necklace"
+      ]
+    },
+    {
+      "number": 33,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#33",
+      "image": "https://assets.vogue.com/photos/6abd373ced41b692f17a55dd/master/w_360,c_limit/00033-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket",
+        "trousers"
+      ]
+    },
+    {
+      "number": 34,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#34",
+      "image": "https://assets.vogue.com/photos/6abd373cbf27cd23829a13a1/master/w_360,c_limit/00034-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket",
+        "trousers"
+      ]
+    },
+    {
+      "number": 35,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#35",
+      "image": "https://assets.vogue.com/photos/6abd373fb3910b83a092d569/master/w_360,c_limit/00035-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": []
+    },
+    {
+      "number": 36,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#36",
+      "image": "https://assets.vogue.com/photos/6abd373eaaf1ad1738dfa0ca/master/w_360,c_limit/00036-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat"
+      ]
+    },
+    {
+      "number": 37,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#37",
+      "image": "https://assets.vogue.com/photos/6abd373f44303d7da7005faf/master/w_360,c_limit/00037-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket",
+        "trousers"
+      ]
+    },
+    {
+      "number": 38,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#38",
+      "image": "https://assets.vogue.com/photos/6abd3741fc16c9c04b77327d/master/w_360,c_limit/00038-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "dress"
+      ]
+    },
+    {
+      "number": 39,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#39",
+      "image": "https://assets.vogue.com/photos/6abd3742fc36c88681ece47d/master/w_360,c_limit/00039-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "trousers",
+        "bag"
+      ]
+    },
+    {
+      "number": 40,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#40",
+      "image": "https://assets.vogue.com/photos/6abd37426779d77ef3144f39/master/w_360,c_limit/00040-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": []
+    },
+    {
+      "number": 41,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#41",
+      "image": "https://assets.vogue.com/photos/6abd37449404cb7496a2379e/master/w_360,c_limit/00041-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat"
+      ]
+    },
+    {
+      "number": 42,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#42",
+      "image": "https://assets.vogue.com/photos/6abd3744b3eb81c1508dc5da/master/w_360,c_limit/00042-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "dress"
+      ]
+    },
+    {
+      "number": 43,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#43",
+      "image": "https://assets.vogue.com/photos/6abd3745504a21767dc56883/master/w_360,c_limit/00043-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket",
+        "trousers"
+      ]
+    },
+    {
+      "number": 44,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#44",
+      "image": "https://assets.vogue.com/photos/6abd37477fd23c7c9c291ea5/master/w_360,c_limit/00044-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat"
+      ]
+    },
+    {
+      "number": 45,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#45",
+      "image": "https://assets.vogue.com/photos/6abd3747aa6197bab56932af/master/w_360,c_limit/00045-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "dress"
+      ]
+    },
+    {
+      "number": 46,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#46",
+      "image": "https://assets.vogue.com/photos/6abd3747a5bdfd5370ba3302/master/w_360,c_limit/00046-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "dress"
+      ]
+    },
+    {
+      "number": 47,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#47",
+      "image": "https://assets.vogue.com/photos/6abd374a7fd23c7c9c291eab/master/w_360,c_limit/00047-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat"
+      ]
+    },
+    {
+      "number": 48,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#48",
+      "image": "https://assets.vogue.com/photos/6abd374aca6e2fbf27ff6f3a/master/w_360,c_limit/00048-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "dress"
+      ]
+    },
+    {
+      "number": 49,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#49",
+      "image": "https://assets.vogue.com/photos/6abd374afe1c8d1c8ffe3039/master/w_360,c_limit/00049-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "bag"
+      ]
+    },
+    {
+      "number": 50,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#50",
+      "image": "https://assets.vogue.com/photos/6abd374cbb05aa2abfbcc5c7/master/w_360,c_limit/00050-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": []
+    },
+    {
+      "number": 51,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#51",
+      "image": "https://assets.vogue.com/photos/6abd374cd0af194eaa82f968/master/w_360,c_limit/00051-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "trousers",
+        "vest"
+      ]
+    },
+    {
+      "number": 52,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#52",
+      "image": "https://assets.vogue.com/photos/6abd374dddeb6c69e0147e4a/master/w_360,c_limit/00052-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "dress",
+        "shorts"
+      ]
+    },
+    {
+      "number": 53,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#53",
+      "image": "https://assets.vogue.com/photos/6abd374ffe9901c003f6c21c/master/w_360,c_limit/00053-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": []
+    },
+    {
+      "number": 54,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#54",
+      "image": "https://assets.vogue.com/photos/6abd374f36e760356e2d0fca/master/w_360,c_limit/00054-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "bag"
+      ]
+    },
+    {
+      "number": 55,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#55",
+      "image": "https://assets.vogue.com/photos/6abd374fe597f65a779773d3/master/w_360,c_limit/00055-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "trousers",
+        "shirt",
+        "bag",
+        "necklace"
+      ]
+    },
+    {
+      "number": 56,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#56",
+      "image": "https://assets.vogue.com/photos/6abd375236e760356e2d0fd0/master/w_360,c_limit/00056-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "trousers",
+        "vest",
+        "scarf"
+      ]
+    },
+    {
+      "number": 57,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#57",
+      "image": "https://assets.vogue.com/photos/6abd3752a72df588bf4a5f71/master/w_360,c_limit/00057-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": []
+    },
+    {
+      "number": 58,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#58",
+      "image": "https://assets.vogue.com/photos/6abd37520a27174566d076f8/master/w_360,c_limit/00058-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "dress"
+      ]
+    },
+    {
+      "number": 59,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#59",
+      "image": "https://assets.vogue.com/photos/6abd3754aeee0c2edcf0af26/master/w_360,c_limit/00059-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "coat",
+        "jacket",
+        "trousers",
+        "bag"
+      ]
+    },
+    {
+      "number": 60,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#60",
+      "image": "https://assets.vogue.com/photos/6abd375545853066432069f7/master/w_360,c_limit/00060-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": []
+    },
+    {
+      "number": 61,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#61",
+      "image": "https://assets.vogue.com/photos/6abd3755cf784b933dcecd50/master/w_360,c_limit/00061-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "trousers"
+      ]
+    },
+    {
+      "number": 62,
+      "url": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#62",
+      "image": "https://assets.vogue.com/photos/6abd3757a5bdfd5370ba3308/master/w_360,c_limit/00062-maison-margiela-spring-2027-ready-to-wear-credit-gorunway.jpg",
+      "metadata_tags": [
+        "dress",
+        "cape"
+      ]
+    }
+  ]
+}
