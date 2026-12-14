@@ -159,3 +159,56 @@ At 8:36, compare the rose upper region with the stronger coral-pink extension be
 ### Persistent folds and mobile panels in look 62
 
 [Look 62](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#62), [detail 21](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/details#21) and [film from 10:10](https://www.youtube.com/watch?v=NzugbziywSs&t=610s) · D72, D89, D141, D146. Follow the nested hip curves, then the suspended side panels. The folds remain recognizable as the panels sweep outward. Compare the [return within one frontal shot](#movement-and-changes-of-configuration) against the relatively stable waist. Count one appearance with both persistent drapery and local movement. Different suspension points or contact with the body could produce both behaviors in the same textile. Seek construction evidence for the panel attachment and a matched specimen for physical drape testing.
+
+## Collection analysis in Chapter 17
+
+[Chapter 17](13-collection-composition-and-sequence.md) · Maison Margiela SS27 · Selected development cases, excluded from blind evaluation. Positions below refer to Vogue's collection gallery, photographed by Isidore Montag for Gorunway.com. Use these passages to check the method. Their selection precludes a collection-wide estimate.
+
+### Opposing placement and carrying variation
+
+**D151–D156, D175–D180.** In matched frontal views trace where a pale end descends from the waist. A free tip can swing across the center. Record its side of origin and the bag held by the same wearer. Left and right here refer to the image as displayed. Use the wearer's side when matching another angle.
+
+| Vogue position | Visible evidence | Complete frontal arrangement | Eligible for comparing sides |
+|---|---|---|---|
+| [17](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#17) | Pale end on the left against a dark floral field, small bag suspended on the right | Yes | Yes |
+| [18](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#18) | Tan pointed fronts over denim, no pale end visible, larger bag on the right | No | No |
+| [19](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#19) | Pale end on the left, olive bag held directly against the hip on image right | Yes | Yes |
+| [20](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#20) | Tucked light top and exposed dark waistband. Neither a descending pale end nor a hand-carried bag is visible. | No | No |
+| [21](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#21) | Pale end against dark florals on the left, small suspended bag on the right | Yes | Yes |
+| [22](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#22) | Pale ends over pink on the left, small suspended bag on the right | Yes | Yes |
+| [23](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#23) | Pale ends against a pale lower field on the left, small suspended bag on the right | Yes | Yes |
+
+Positions 18 and 20 are observed negatives for this visible arrangement. Concealed construction remains outside the test. Five of seven fronts show the composition. All five comparable pairs occupy opposite sides. With no variation in either side among those pairs, there is no comparison for a claim that one side follows the other. Preserve the different carry in 19.
+
+At [3:50](https://www.youtube.com/watch?v=NzugbziywSs&t=230s), match the floral upper field of 23 to its own bag. A second wearer enters behind. At [3:56](https://www.youtube.com/watch?v=NzugbziywSs&t=236s), the pale ends separate visually from the lower field and the bag becomes harder to see. Combining wearers or treating each frame as a new appearance would corrupt the count.
+
+**Order check.** Compare [20](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#20) through [24](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#24). For the visible waist treatment the sequence is `0 1 1 1 0`. Swapping 21 and 22 as in the [second gallery under D112](10-color.md#d112-evaluate-color-change-within-and-across-shows) preserves the three-look run and reverses the directed palette change between them. The [film from 3:35](https://www.youtube.com/watch?v=NzugbziywSs&t=215s) supports Vogue's order there. If the center of that run were missing, apply D155. Keep the [two lengths in 22](#two-contrasts-and-a-hanging-end-in-look-22) separate from any claim of progressive lengthening.
+
+### Same frequency, different rhythm
+
+**D154, D157–D160, D163–D167.** Examine positions [38](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#38), [39](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#39), [40](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#40), [41](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#41) and [42](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#42). In 39 the cream grid is clear on the torso and the forearms extend beyond it. In 42 finer crossings are visible on the arms. Distinguish that finer treatment from the coarse upper-body grid.
+
+| Visible event | 38 | 39 | 40 | 41 | 42 | Positions | Runs inside this passage |
+|---|---|---|---|---|---|---|---|
+| Coarse upper grid | 1 | 1 | 1 | 0 | 0 | 3/5 | One of length three |
+| Forearm crossings | 1 | 0 | 1 | 0 | 1 | 3/5 | Three singletons |
+
+Only 38 and 40 meet both descriptions. Their grid colors differ. Geometry groups the pair at this resolution, while adding color separates them. Inspect cell scale and strand position in a closer view before grouping finer types. Report the difference in rhythm within these five looks. A formal section boundary requires wider context.
+
+### Return of a subject
+
+**D157–D162, D171–D173.** In [29](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#29) and [30](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#30) follow the large bird imagery through the draped fields. Examine the intervening visible fronts in [31](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#31) and [32](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#32) before comparing the illustration framed by the dark jacket in [33](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#33). For prominent front-facing bird imagery there are two initial sightings, two intervening positions without that display and a return. At artwork level the visible renderings differ. See [D125](11-motifs-and-surface-treatments.md#d125-resolve-artwork-identity-and-design-variants). A hidden reverse or fabric inside a fold cannot settle an all-surfaces absence.
+
+Trace florals from the upper field in [56](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#56) to the lower field and neckline in [57](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#57), across the silhouette in [58](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#58) and inside the dark outer framing in [59](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#59). This separates a persistent theme from changing placement. Check adjacent passages before assigning a bridge, progression or declared chapter.
+
+### Which pair is closest
+
+**D166–D168.** Compare [2](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#2), [4](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#4) and [24](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#24). The gray tailored jacket and trouser fields bring 2 and 24 together. Switching to the bag comparison brings 4 and 24 together. Both show a dark bag on image right. The hand on that side in 2 has no visible bag. Report the leading pair separately for each question. A repeated area of dark fabric alone cannot establish that the underlying assemblies match.
+
+### Similar fronts and uncertain family membership
+
+**D169–D174.** Match the V-shaped edges, four-button layout and paired lower points in [18](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#18), [34](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#34) and [35](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#35). The fronts meet in 18. They open over related blue and yellow fields in 34 and 35. Track the openings and relative locations of lower points, pocket edges and armholes separately.
+
+The [film from 5:44 to 5:55](https://www.youtube.com/watch?v=NzugbziywSs&t=344s) helps trace a partially covered blue edge under the jacket in 34 and the exposed shoulder and pocket of the yellow front in 35. [NOWFASHION 036](https://nowfashion.com/media/maison-margiela-ready-to-wear-spring-summer-2027-paris-runway-look-036) corresponds to Vogue 35. Count that as another view of one appearance.
+
+Challenge the match with similar button spacing on the dark front in [4](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#4) and the broader V-shaped comparison in [51](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#51). Four buttons alone have limited identifying value. Preserve three candidate appearances for the narrower comparison. Compare a shared front treatment with separate designs pending better evidence of the sides, back and joins. The sequence alone cannot establish a common cut or a development path from tan to blue to yellow.

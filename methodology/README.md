@@ -1,12 +1,12 @@
 # Runway research methodology
 
-**Edition 3 · 14 December 2026 · Decisions D01–D150 accepted by Eugenia**
+**Edition 4 · 14 December 2026 · Decisions D01–D180 accepted by Eugenia**
 
 The first research question is how a single house composed one collection. Start with Maison Margiela mainline ready-to-wear, Spring/Summer 2027. Describe the objects, their visible forms and the relationships between them. Then measure what recurs, what varies and where it occurs in the sequence. A broader claim about the house requires comparable collections over time.
 
 [Upper-body garments](01-upper-body.md) · [Other garments and transformations](02-garments.md) · [Footwear, bags and accessories](03-footwear-bags-accessories.md) · [Evidence and reliability](04-evidence-and-reliability.md) · [Visual cases](05-visual-cases.md) · [Chapter 11 — Silhouette, fit, volume and proportions](06-silhouette-fit-volume-proportions.md) · [Shared statistical framework](07-statistical-inference.md)
 
-[Chapter 12 — Garment construction and design details](08-construction-and-details.md) · [Chapter 13 — Materials and textiles](09-materials-and-textiles.md) · [Chapter 14 — Color and color relationships](10-color.md) · [Chapter 15 — Prints, motifs and surface treatments](11-motifs-and-surface-treatments.md) · [Chapter 16 — Styling and layering](12-styling-and-layering.md) · [Status and history](#status-and-history)
+[Chapter 12 — Garment construction and design details](08-construction-and-details.md) · [Chapter 13 — Materials and textiles](09-materials-and-textiles.md) · [Chapter 14 — Color and color relationships](10-color.md) · [Chapter 15 — Prints, motifs and surface treatments](11-motifs-and-surface-treatments.md) · [Chapter 16 — Styling and layering](12-styling-and-layering.md) · [Chapter 17 — Collection composition, sequence and analysis](13-collection-composition-and-sequence.md) · [Status and history](#status-and-history)
 
 ## How to use the method
 
@@ -37,6 +37,7 @@ The [look 4 example](05-visual-cases.md#garments-and-transformations) shows why 
 | Term | Use in this project |
 |---|---|
 | Family, group, type and subtype | Progress from broad object class through recognizable structure to a specific variant. Compare at a common classification depth. When a parent is confirmed, unresolved children still contribute to that parent. |
+| Analytical design family | Group designs by distinctive shared relationships under [D169](13-collection-composition-and-sequence.md#d169-distinguish-design-families-from-individual-appearances). Specify the scope, from a component to a whole configuration. Several design families can occur within one object type. |
 | Archetype and visual reference | An archetype is a recognizable design form supported by a combination of cues. A reference identifies the cues that survive when the full archetype is uncertain or transformed. |
 | Feature and component | A feature is a property such as curvature. A component is a distinguishable part such as a collar. Neither automatically adds an independent item. |
 | Motif and ground | Record a repeated or placed visual element, its color, scale and location separately from the background. A motif can recur across unrelated objects. |
@@ -288,7 +289,44 @@ Each ID opens the relevant rule. The chapters give the reasoning, visual clues, 
 | [D149 Relationship detection](12-styling-and-layering.md#d149-detect-relationships-with-unresolved-item-identities) | Allow relationship detection independently of exact object classification. |
 | [D150 Styling validation](12-styling-and-layering.md#d150-validate-styling-observations-and-their-consequences) | Validate detection, identity, relationships, configuration, movement, measurements and aggregation independently. |
 
+### Chapter 17 — Collection composition, sequence and analysis
+
+| Decision | Agreed rule |
+|---|---|
+| [D151 Composition](13-collection-composition-and-sequence.md#d151-separate-the-measures-of-collection-composition) | Distinguish look and design prevalence, variant diversity, visual coverage, styling diversity and sequence distribution. |
+| [D152 Co-occurrence](13-collection-composition-and-sequence.md#d152-identify-the-participants-in-a-co-occurrence) | Locate each relationship at the component, garment, region, look or sequence level and check that states coexist. |
+| [D153 Source order](13-collection-composition-and-sequence.md#d153-reconcile-evidence-of-presentation-order) | Keep planned, observed, edited, published and reconciled orders with evidence for each ordering claim. |
+| [D154 Sequence](13-collection-composition-and-sequence.md#d154-measure-runs-gaps-and-directed-transitions) | Measure repetition, spacing, concentration, interruption, reintroduction and direction using eligible positions and pairs. |
+| [D155 Incomplete sequences](13-collection-composition-and-sequence.md#d155-preserve-unknown-positions-and-alternative-orders) | Recalculate results under jointly possible classifications and orders. Preserve gaps and report what survives. |
+| [D156 Forms of change](13-collection-composition-and-sequence.md#d156-distinguish-repetition-variation-and-progression) | Identify what persists, varies, substitutes or transforms before claiming a progression. |
+| [D157 Sections and themes](13-collection-composition-and-sequence.md#d157-separate-declared-chapters-from-analytical-sections) | Distinguish house statements, presentation cues, analytical sections and themes that can recur across them. |
+| [D158 Boundary search](13-collection-composition-and-sequence.md#d158-locate-boundaries-by-dimension-and-scale) | Compare local and broader changes with an undivided sequence. Preserve uncertain boundary locations. |
+| [D159 Transition form](13-collection-composition-and-sequence.md#d159-describe-how-transitions-unfold) | Distinguish abrupt, gradual, staggered, alternating, interrupted and isolated changes. |
+| [D160 Overlap](13-collection-composition-and-sequence.md#d160-preserve-overlaps-and-bridge-looks) | Allow simultaneous themes and document how an appearance connects two passages. |
+| [D161 Reappearance](13-collection-composition-and-sequence.md#d161-establish-returns-after-observed-gaps) | Verify the returning trait, its level of identity and the intervening evidence before counting a return. |
+| [D162 Section validation](13-collection-composition-and-sequence.md#d162-test-section-stability-independently) | Assess boundaries, memberships, overlap, bridges and returns under alternatives and against independent readings. |
+| [D163 Diversity](13-collection-composition-and-sequence.md#d163-define-what-counts-as-different) | Measure variety in traits, configurations and distinct designs at an explicit resolution and weighting. |
+| [D164 Concentration](13-collection-composition-and-sequence.md#d164-measure-concentration-and-effective-diversity) | Compare richness, dominance, concentration and effective numbers on a declared distribution. |
+| [D165 Group variation](13-collection-composition-and-sequence.md#d165-separate-variation-within-and-between-groups) | Compare local diversity, shared elements and turnover across sections or design families. |
+| [D166 Similarity](13-collection-composition-and-sequence.md#d166-compare-similarity-by-dimension-and-region) | Compare matched evidence by dimension. Keep resemblance, feature agreement and physical identity distinct. |
+| [D167 Redundancy](13-collection-composition-and-sequence.md#d167-measure-the-contribution-of-repetition) | Distinguish recurring appearances, close resemblance and the new information each appearance contributes. |
+| [D168 Comparability](13-collection-composition-and-sequence.md#d168-check-the-fairness-of-diversity-comparisons) | Test sensitivity to population size, coverage, definition, weighting and uncertain matches. |
+| [D169 Design identity](13-collection-composition-and-sequence.md#d169-distinguish-design-families-from-individual-appearances) | Separate analytical design families, base designs, variants, physical items, appearances and worn states. |
+| [D170 Family membership](13-collection-composition-and-sequence.md#d170-test-membership-against-competing-designs) | Compare distinctive shared landmarks, close alternatives, contradictions and concealed regions. |
+| [D171 Variants](13-collection-composition-and-sequence.md#d171-describe-variants-by-what-changes) | Separate changes to components, execution and presentation while preserving the composition. |
+| [D172 Transformation](13-collection-composition-and-sequence.md#d172-describe-transformations-relative-to-a-reference) | Record what persists and what changes relative to a named reference, including regional geometry and movement. |
+| [D173 Pathways](13-collection-composition-and-sequence.md#d173-distinguish-comparison-paths-from-design-history) | Separate visible correspondences, presentation order, observed changes and documented development. |
+| [D174 Family validation](13-collection-composition-and-sequence.md#d174-validate-matches-and-family-structure) | Evaluate pairs and complete groups, including splits, mergers and effects on collection findings. |
+| [D175 Automated discovery](13-collection-composition-and-sequence.md#d175-separate-routine-summaries-from-discovery) | Distinguish predefined questions from exploratory searches and retain the complete search history. |
+| [D176 Alternatives](13-collection-composition-and-sequence.md#d176-challenge-candidate-findings) | Check opportunities, counterexamples, competing explanations and independent evidence for each candidate. |
+| [D177 Search and inference](13-collection-composition-and-sequence.md#d177-account-for-the-search-in-statistical-claims) | Match inference to the search and dependence structure. Separate description, exploration and confirmation. |
+| [D178 Analytical validation](13-collection-composition-and-sequence.md#d178-validate-the-complete-analytical-process) | Test observation, relationships, measurement, structure, discovery and synthesis, including omissions. |
+| [D179 Priorities](13-collection-composition-and-sequence.md#d179-prioritize-findings-and-review-separately) | Rank readiness for synthesis separately from the value of further investigation. |
+| [D180 Synthesis](13-collection-composition-and-sequence.md#d180-synthesize-findings-with-traceable-evidence) | Connect conclusions to evidence, scope, limitations and alternatives. Reassess dependent findings after revisions. |
+
 ## Status and history
+
+**14 December 2026 · Edition 4.** Eugenia approved D151–D180. [Chapter 17](13-collection-composition-and-sequence.md) covers composition and order (D151–D156), sections and returns (D157–D162), diversity and similarity (D163–D168), design families and transformation pathways (D169–D174), and automated discovery, validation and synthesis (D175–D180). The [casebook](05-visual-cases.md#collection-analysis-in-chapter-17) adds matched development passages. D01–D150 retain their numbers and definitions. No decision is superseded.
 
 **14 December 2026 · Edition 3.** Eugenia approved construction and design details (D69–D78), materials and textiles (D79–D96), color (D97–D114), prints, motifs and surface treatments (D115–D132), and styling and layering (D133–D150). All prior IDs and their scope remain in force. The [casebook](05-visual-cases.md#matched-cases-across-chapters-1216) adds development examples. The four parallel research registers each contribute 18 decisions in their original order.
 
@@ -318,7 +356,12 @@ Each ID opens the relevant rule. The chapters give the reasoning, visual clues, 
 | D97–D114 | Yes | Color evidence, region measurement, palettes, perception and change | No universal color-distance threshold or validated observer model. Fine shade claims require comparable evidence. |
 | D115–D132 | Yes | Motif identity, variants, techniques, partial counts, coverage and recurrence | Design matching, projected geometry, automated detection and category boundaries require independent checks. |
 | D133–D150 | Yes | Participants, wearing states, spatial relationships, transitions and eligible opportunities | No automated relationship acceptance or composite styling score. |
+| D151–D156 | Yes | Composition, co-occurrence, evidence of order, recurrence, gaps and change | Selected sequences illustrate the rules. A complete pilot analysis remains pending. |
+| D157–D162 | Yes | Sections, transitions, overlapping themes, bridges and returns | No fitted segmentation rule or independent assessment of boundaries. |
+| D163–D168 | Yes | Diversity, concentration, similarity, contribution and fair comparison | Coverage, definitions, weighting and matching sensitivity require study for each comparison. |
+| D169–D174 | Yes | Family membership, variants, transformations, pathways and validation | Individual groupings remain provisional. No family matching performance has been established. |
+| D175–D180 | Yes | Systematic and exploratory analysis, statistical safeguards, validation and evidence-linked synthesis | No automated discovery system, calibrated ranking or independent benchmark is implied. |
 
 **Validation record.** No independent benchmark result has been entered for this edition. The visual cases are teaching examples. Future results should identify the evaluated decision and feature, method revision, evidence, independent reference population, uncertainty and review cost. Record changes and supersession under D45, leaving the original reasoning traceable.
 
-**Scope of this edition.** The method now covers construction, materials, color, motifs and styling through Chapter 16. Collection composition, sequence and analysis are the next research topic. This edition changes no software, inventory records or review status. The [software README](../README.md) describes the existing inventory. Its draft terms may differ from the accepted methodology.
+**Scope of this edition.** The approved methodology extends through Chapter 17. Beauty and grooming remain outside this edition. This edition changes no software, inventory records or review status. The [software README](../README.md) describes the existing inventory. Its draft terms may differ from the accepted methodology.
