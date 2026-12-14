@@ -1,10 +1,10 @@
 # Runway research methodology
 
-**Edition 1 · 14 December 2026 · Decisions D01–D46 accepted by Eugenia**
+**Edition 2 · 14 December 2026 · Decisions D01–D68 accepted by Eugenia**
 
 The first research question is how a single house composed one collection. Start with Maison Margiela mainline ready-to-wear, Spring/Summer 2027. Describe the objects, their visible forms and the relationships between them. Then measure what recurs, what varies and where it occurs in the sequence. A broader claim about the house requires comparable collections over time.
 
-[Upper-body garments](01-upper-body.md) · [Other garments and transformations](02-garments.md) · [Footwear, bags and accessories](03-footwear-bags-accessories.md) · [Evidence and reliability](04-evidence-and-reliability.md) · [Visual cases](05-visual-cases.md) · [Status and history](#status-and-history)
+[Upper-body garments](01-upper-body.md) · [Other garments and transformations](02-garments.md) · [Footwear, bags and accessories](03-footwear-bags-accessories.md) · [Evidence and reliability](04-evidence-and-reliability.md) · [Visual cases](05-visual-cases.md) · [Chapter 11 — Silhouette, fit, volume and proportions](06-silhouette-fit-volume-proportions.md) · [Shared statistical framework](07-statistical-inference.md) · [Status and history](#status-and-history)
 
 ## How to use the method
 
@@ -13,6 +13,8 @@ The first research question is how a single house composed one collection. Start
 3. **Classify as far as the evidence permits.** Use family → group → type → subtype. For example, garment → upper-body garment → shirt → Western shirt. Keep one primary physical identity per established object, with a broader parent or unresolved identity when needed. Preserve all supported constituent forms and features.
 4. **Describe the dimensions independently.** For each claim retain the view, location, visible clue or attributed evidence, closest alternative, missing discriminator and counting effect. A single skirt can be pencil-shaped, wrap-constructed, pleated, mini-length and made of documented denim.
 5. **Check the nearest alternative.** Follow the links below for visual tests. When a decisive cue is missing, seek the most useful additional view. Keep the supported features, leave the disputed claim open and report its effect on the answer.
+6. **Examine the composition.** Compare visible layers, parts and the whole look. Check matched details and available footage for movement, changes in configuration and the contribution of styling.
+7. **Match the conclusion to the evidence.** A verified census describes the collection directly. State what could vary before using a statistical test. Assess magnitude, statistical evidence, reliability and design relevance separately.
 
 The vocabulary is gender-neutral. Record the positioning of a collection separately. Use shared terms across houses, retain house-specific names and aliases with their sources, and allow documented extensions where the core vocabulary is insufficient. A glossary entry establishes vocabulary only. It says nothing about whether that item appeared in the pilot collection.
 
@@ -129,7 +131,41 @@ Each ID opens the relevant rule. The chapters give the reasoning, visual clues, 
 | [D45 Method records](04-evidence-and-reliability.md#d45-maintain-a-versioned-research-record) | Keep versioned decisions, vocabulary, identification rules, reference cases and validation history together. |
 | [D46 Status](04-evidence-and-reliability.md#d46-distinguish-approval-from-evidence-of-performance) | Record acceptance, specification, implementation and validation separately. |
 
+### Chapter 11 — Silhouette, fit, volume and proportions
+
+| Decision | Agreed rule |
+|---|---|
+| [D47 Silhouette by subject](06-silhouette-fit-volume-proportions.md#d47-preserve-silhouettes-at-five-scales) | Preserve the styled look, visible clothing, garment, component and region. Trace each visible layer and how shapes interact. |
+| [D48 Visual emphasis](06-silhouette-fit-volume-proportions.md#d48-separate-contour-from-visual-emphasis) | Separate the outer contour from internal lines, color and other cues that mark a region. |
+| [D49 Shape vocabulary](06-silhouette-fit-volume-proportions.md#d49-preserve-fashion-names-and-the-geometry-behind-them) | Keep compatible fashion names and independent geometric descriptions at the depth the evidence supports. |
+| [D50 Fit and ease](06-silhouette-fit-volume-proportions.md#d50-distinguish-apparent-fit-from-physical-ease) | Separate apparent fit from physical ease, intended fit, size, stretch and contact. |
+| [D51 Regional fit and presentation](06-silhouette-fit-volume-proportions.md#d51-record-regional-fit-and-presentation) | Name the reference surface. Count visible treatments such as scrunched sleeves even when their origin is uncertain. |
+| [D52 Oversized effects](06-silhouette-fit-volume-proportions.md#d52-distinguish-oversized-effects-from-sizing-and-scale) | Distinguish component dimensions, whole-garment appearance, intended fit, sizing and documented enlargement. |
+| [D53 Fullness](06-silhouette-fit-volume-proportions.md#d53-locate-fullness-and-its-direction) | Locate volume and its distribution. Describe a direction only when the view establishes it. |
+| [D54 Structure and fluidity](06-silhouette-fit-volume-proportions.md#d54-describe-structure-and-fluidity-independently) | Preserve both by region. Separate appearance, observed motion and physical support. |
+| [D55 Proportions](06-silhouette-fit-volume-proportions.md#d55-measure-proportions-and-tag-contrasts) | Compare with the body, within a form and across components. Tag contrasting proportions and their order. |
+| [D56 Waist](06-silhouette-fit-volume-proportions.md#d56-keep-six-waist-observations-independent) | Keep anatomical, constructed, styling, geometric, release and visual observations independent. |
+| [D57 Length](06-silhouette-fit-volume-proportions.md#d57-measure-lengths-and-their-relationships) | Measure the main form, components, layers, maximum extension and coverage. Classify relationships even when attachment is unresolved. |
+| [D58 Continuous measurements](06-silhouette-fit-volume-proportions.md#d58-preserve-continuous-measurements-alongside-descriptions) | Keep raw landmarks, reference, view, units, calculations and uncertainty alongside descriptive terms. |
+| [D59 Composition and transformation](06-silhouette-fit-volume-proportions.md#d59-preserve-the-composition-and-the-source-of-a-transformation) | Separate result, location, cue, construction, presentation and transformation. Study design and styling contributions equally. |
+| [D60 Video and movement](06-silhouette-fit-volume-proportions.md#d60-include-video-in-standard-review) | Review usable footage for identification and movement. Separate transient motion, recurring shapes and changed configurations. |
+| [D61 Comparable evidence](06-silhouette-fit-volume-proportions.md#d61-match-evidence-requirements-to-the-feature) | Set evidence requirements by feature. Compare results using all usable evidence and comparable evidence where possible. |
+| [D62 Measurement validation](06-silhouette-fit-volume-proportions.md#d62-validate-continuous-measurements-at-five-levels) | Extend D41–D44 to continuous values. Validate at five levels with precision determined by the research question. |
+
+### Shared statistical framework
+
+| Decision | Agreed rule |
+|---|---|
+| [D63 Scope of inference](07-statistical-inference.md#d63-define-the-scope-of-inference) | Distinguish complete counts, patterns within a show, fixed comparisons and wider claims. Use tests only for a defined source of variation. |
+| [D64 Uncertainty](07-statistical-inference.md#d64-propagate-uncertainty-by-source) | Distinguish unresolved evidence, identification errors, measurement variation, systematic bias and sampling or prediction uncertainty. |
+| [D65 Interpretation](07-statistical-inference.md#d65-separate-magnitude-statistical-evidence-reliability-and-design-relevance) | Assess magnitude, statistical evidence, reliability and design relevance independently. |
+| [D66 Method selection](07-statistical-inference.md#d66-match-the-method-to-the-question-and-dependence) | Match units, reference model, weighting and dependence to the question and population. |
+| [D67 Discovery and confirmation](07-statistical-inference.md#d67-separate-exploration-from-confirmation) | Disclose the search, control multiple comparisons where appropriate and use independent evidence for confirmation. |
+| [D68 Meaningful stability](07-statistical-inference.md#d68-test-meaningful-stability) | Justify equivalence bounds in advance. Assess stability separately from evidence of change. |
+
 ## Status and history
+
+**14 December 2026 · Edition 2.** Eugenia approved Chapter 11 (D47–D62) and the shared statistical framework (D63–D68). This edition adds layer and composition analysis, movement, continuous measurement, validation criteria and guidance on the scope of statistical claims. It extends D41–D44 to continuous measurements and adds [visual cases](05-visual-cases.md#silhouette-fit-volume-and-proportions). D01–D46 retain their original definitions and numbers. No decision is superseded.
 
 **14 December 2026 · Edition 1.** Eugenia approved D01–D06 after the upper-body discussion, D07–D18 after the remaining garment and transformation discussion, D19–D34 after footwear, bags and accessories, and D35–D46 after evidence and reliability. This first consolidated edition preserves that numbering. No decision is superseded. Overlapping rules retain their own scope, especially D05, D15, D16 and D32.
 
@@ -139,7 +175,10 @@ Each ID opens the relevant rule. The chapters give the reasoning, visual clues, 
 | D19–D34 | Yes | Object vocabulary, carrying, scale, attachment, counting and detail requirements. Relative scale remains qualitative. | No calibrated numerical boundaries or validated automated labels |
 | D35–D44 | Yes | Evidence states, review policy, measurements and evaluation approach. Numerical performance objectives remain targets. | No source feed selected, acceptance thresholds fitted or performance demonstrated |
 | D45–D46 | Yes | The register, rule chapters, example set and this status record document the method | No executable rule set, evaluation run or automated status tracking |
+| D47–D57 | Yes | Visual vocabulary, layer and region boundaries, fit, volume, proportions, waist and length relationships | No implementation, inventory relabeling or independent adjudication of these cases |
+| D58–D62 | Yes | Measurement protocol, composition, motion, comparable evidence and five levels of validation | No calibrated thresholds, independent measurement study or automated acceptance results |
+| D63–D68 | Yes | Scope of inference, uncertainty, interpretation, method choice, multiple comparisons and equivalence | Worked examples are hypothetical. No statistical analysis of the pilot or validated model is claimed. |
 
 **Validation record.** No independent benchmark result has been entered for this edition. The visual cases are teaching examples. Future results should identify the evaluated decision and feature, method revision, evidence, independent reference population, uncertainty and review cost. Record changes and supersession under D45, leaving the original reasoning traceable.
 
-**Scope of this edition.** The vocabulary reflects the discussions to date. It covers silhouette, construction, materials, color and styling where needed to distinguish objects. Exhaustive independent classifications of those dimensions, numerical cutoffs and calibrated model performance remain open. The [software README](../README.md) describes the existing inventory. Its draft terms may differ from the accepted methodology.
+**Scope of this edition.** Chapter 11 treats silhouette, fit, volume and proportions as research dimensions. Construction, materials, color and styling are covered where needed to identify objects and explain visible effects. More detailed classifications, comparable reference populations, numerical tolerances and calibrated performance remain open. The [software README](../README.md) describes the existing inventory. Its draft terms may differ from the accepted methodology.

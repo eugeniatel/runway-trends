@@ -60,3 +60,42 @@ In look 25, ask separately whether a bag is visible, whether **two container for
 For an example of a confirmed construction outside the runway sample, compare [Dior's *Partie Fine*](https://www.metmuseum.org/art/collection/search/83265) with the [Margiela jacket reconstructed from trousers](https://www.metmuseum.org/art/collection/search/781944). The former illustrates multiple pieces producing a unified outline. The latter separates the finished item's identity from its documented origin. Neither establishes the construction of a similar-looking Margiela SS27 outfit.
 
 **Review status and reuse.** Retain the version of the rule used for each reading. A future adjudication should identify the particular claim resolved, the decisive evidence and any remaining ambiguity. Keep these examples outside any blind performance estimate for the rules they helped develop. See D42 and D46.
+
+## Silhouette, fit, volume and proportions
+
+[Chapter 11](06-silhouette-fit-volume-proportions.md) · D47–D61
+
+Vogue credits the Margiela collection images to Isidore Montag and the detail images to Gianluca Carraro, both for Gorunway.com. The gallery positions and film times below refer to the material examined on 14 December 2026.
+
+### Which edge defines the silhouette?
+
+| Views and decisions | What the example supports | Where identification stops and what would help |
+|---|---|---|
+| [Look 1](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#1) · D47–D49 | The burgundy bag broadens one side of the styled look at thigh level. Trace the clothing edge separately wherever it remains visible. | Using the bag edge as the coat edge would overstate the coat’s width. Seek a view with the bag clear of the coat or leave the hidden segment open. |
+| [Look 62](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#62), [detail 21](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/details#21) · D47–D49 | A fitted-looking central torso sits within a much wider cape-like outline. Use the detail to inspect the torso and the full view to trace the outer span. | Both shapes can occur in one look. Trace the shoulder and back connections before assigning the outer shape to an independent cape. |
+| [Look 22](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#22), [detail 7](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/details#7) · D48, D56, D57 | A white band crosses the green and pink areas. The long tie ends extend below the principal hem. | Locate the color division, hem and tie tips separately. The band alone cannot locate the anatomical waist. Including the tie tips would lengthen a measurement of the main body. |
+| [Look 47](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#47), [detail 15](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/details#15) · D47–D49 | The dark open coat and visible floral section together give the look an A-line outline. The detail shows pocket stitching near the hand and a lower transverse seam on the floral section. | The coat obscures where the floral form starts to widen. Seek a clearer view from the upper torso down before assigning a trapeze silhouette to that form. A lower seam alone cannot locate the start of the flare. |
+
+### Fit and volume by region
+
+| Views and decisions | What the example supports | Where identification stops and what would help |
+|---|---|---|
+| [Look 10](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#10) · D50–D52 | A fitted-looking waist, a short close-fitting shape across the bust and sleeves scrunched at both elbows | Trace the bust edge to distinguish an overlay from a fold. Look for fixed gathering or a view of the sleeves extended. The visible bunching alone leaves built-in shaping and pushed-up sleeves open. |
+| [Look 49](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#49) · D50–D52 | Broad shoulders and sleeves reaching nearly to the fingers give a slightly oversized effect in sleeve length relative to the wrist. | Confirm the cuff positions with the arms relaxed. Neither the sleeve length nor shoulder span establishes the fit of the whole coat or the amount of ease. |
+| [Look 44](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#44), [detail 14](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/details#14) · D53–D54 | The profile shows a sculpted upper section projecting forward and looser folds below. | Keep the two regional readings. Compare the same areas across movement to assess shape retention. The still views cannot establish stiffness, internal supports or the effect of pressure from the arm and bag. |
+
+### Waist placement and lower edges in look 52
+
+[Look 52](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#52) and [detail 16](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/details#16) · D55–D59. Follow the pink crossover to the gathers on image right. Locate the narrow floral band and bow, the narrowest point of the torso outline and the abrupt flare below. Record the second transverse line farther down separately. See [D58 for a comparison of the two spans](06-silhouette-fit-volume-proportions.md#worked-comparison-in-look-52). The geometric waist can be located on the outline even if the anatomical waist and the construction of the join remain uncertain.
+
+The full view shows two staggered edges in the floral area and a glossy pink section extending below. Name the edge used for each length. [NOWFASHION position 52](https://nowfashion.com/media/maison-margiela-ready-to-wear-spring-summer-2027-paris-runway-look-052), credited to PR, describes a pink underskirt. Its similar view leaves the attachment unresolved. Seek a view of the join before distinguishing a separate underskirt from an attached extension or lining.
+
+### Movement and changes of configuration
+
+**Margiela SS27, look 62 · D59–D61.** Match the [house film at 10:10](https://www.youtube.com/watch?v=NzugbziywSs&t=610s) to the full look above. At 10:12, the rear view shows a smooth upper back with folds descending from the waist between long panels. The fabric sweeps out in the turn at 10:15. The foot close-up at 10:16 interrupts the view of the full outline.
+
+Compare **10:18.5 and 10:19.5** within the same frontal shot. The lower outline on image right billows out and returns while the waist remains relatively stable. This supports local movement. The turn changes the viewing angle, and the edit has returned to look 1 by 10:20.5. Neither provides a comparable frame for measuring the same frontal span.
+
+**Chalayan SS07 · D35, D59–D61.** In Marcio Madeira’s Vogue photographs at [collection position 27](https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan/slideshow/collection#27) and [position 28](https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan/slideshow/collection#28), trace the beaded zigzag border near the knees. It remains near that level in both photographs. The longer outer section covers the legs in the first and opens in the second, leaving long sides visible. [Sarah Mower’s runway review, 3 October 2006](https://www.vogue.com/fashion-shows/spring-2007-ready-to-wear/chalayan), reports a rising hem during the transformation. The photographs establish a change in front coverage. To measure how far a particular hem rose, follow that same edge through the transition.
+
+**Review status.** These Chapter 11 cases are development examples under D42 and D45. Preserve the view and time for each reading. Additional views and successive states contribute to the same appearance. Keep these cases outside blind evaluation for the rules they informed.
