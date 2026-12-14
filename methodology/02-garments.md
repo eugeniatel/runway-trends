@@ -316,8 +316,10 @@ Margiela 48 illustrates the last boundary. [NOWFASHION](https://nowfashion.com/m
 
 | Measure | Inclusion rule | Example question |
 |---|---|---|
-| Physical garment prevalence | A physically established garment meeting the type definition | How many looks contain an independent skirt? |
-| Visual form prevalence | A recognizable form, including supported integrated versions | How many looks present a skirt form? |
-| Design feature prevalence | A visible or documented characteristic within the stated scope | How many looks feature a waist tie on any garment? |
+| Look prevalence of an independent garment | A physically established garment meeting the type definition | How many looks contain an independent skirt? |
+| Look prevalence of a visible form | A recognizable form, including supported integrated versions | How many looks present a skirt form? |
+| Look prevalence of a feature | A visible or documented characteristic within the stated scope | How many looks feature a waist tie on any garment? |
 
-**Worked example, hypothetical.** In 60 fully assessed looks, 12 show independent skirts. Six additional looks show integrated skirt panels over trousers. Physical skirt prevalence is 12/60 (20%). Skirt-form prevalence is 18/60 (30%). If 15 looks have a waist tie, tie prevalence is 15/60 (25%). The last set may overlap either of the first two. When the same look has both a skirt and an integrated panel, use the union of look numbers for form prevalence.
+**Worked example, hypothetical.** In 60 fully assessed looks, 12 show independent skirts. Six additional looks show integrated skirt panels over trousers. The look share with independent skirts is 12/60 (20%). The look share with skirt forms is 18/60 (30%). If 15 looks have a waist tie, the look share with ties is 15/60 (25%). The last set may overlap either of the first two. When the same look has both a skirt and an integrated panel, use the union of look numbers for form prevalence.
+
+**Two independent choices.** State what qualifies and what counts as one observation. One independent skirt among four garments distributed across two looks gives 1/2 of looks with a skirt and 1/4 of garments classified as skirts. In [D93](09-materials-and-textiles.md#d93-define-material-prevalence-and-diversity) and [D129](11-motifs-and-surface-treatments.md#d129-measure-pattern-prevalence-and-design-diversity), an item or garment rate has physical items or garments as its denominator. Retain the explicit unit in every result, including comparisons of visible forms.

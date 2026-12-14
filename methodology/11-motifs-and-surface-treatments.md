@@ -1026,7 +1026,7 @@ Report two definitions for pattern prevalence. The motif-based measure requires 
 | Question | Numerator | Denominator |
 |---|---|---|
 | Look prevalence | Looks with the feature | Eligible looks |
-| Physical item prevalence | Confirmed physical items with the feature | Eligible physical items |
+| Physical item prevalence (item unit) | Confirmed physical items with the feature | Eligible physical items |
 | Visible-form prevalence | Qualifying visible forms | Eligible visible forms |
 | Component prevalence | Qualifying components | Eligible components |
 | Patterned-region distribution | Qualifying patterned regions | Eligible patterned regions |

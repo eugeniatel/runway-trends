@@ -1,12 +1,12 @@
 # Runway research methodology
 
-**Edition 4 · 14 December 2026 · Decisions D01–D180 accepted by Eugenia**
+**Edition 5 · 14 December 2026 · Decisions D01–D222 accepted by Eugenia**
 
 The first research question is how a single house composed one collection. Start with Maison Margiela mainline ready-to-wear, Spring/Summer 2027. Describe the objects, their visible forms and the relationships between them. Then measure what recurs, what varies and where it occurs in the sequence. A broader claim about the house requires comparable collections over time.
 
 [Upper-body garments](01-upper-body.md) · [Other garments and transformations](02-garments.md) · [Footwear, bags and accessories](03-footwear-bags-accessories.md) · [Evidence and reliability](04-evidence-and-reliability.md) · [Visual cases](05-visual-cases.md) · [Chapter 11 — Silhouette, fit, volume and proportions](06-silhouette-fit-volume-proportions.md) · [Shared statistical framework](07-statistical-inference.md)
 
-[Chapter 12 — Garment construction and design details](08-construction-and-details.md) · [Chapter 13 — Materials and textiles](09-materials-and-textiles.md) · [Chapter 14 — Color and color relationships](10-color.md) · [Chapter 15 — Prints, motifs and surface treatments](11-motifs-and-surface-treatments.md) · [Chapter 16 — Styling and layering](12-styling-and-layering.md) · [Chapter 17 — Collection composition, sequence and analysis](13-collection-composition-and-sequence.md) · [Status and history](#status-and-history)
+[Chapter 12 — Garment construction and design details](08-construction-and-details.md) · [Chapter 13 — Materials and textiles](09-materials-and-textiles.md) · [Chapter 14 — Color and color relationships](10-color.md) · [Chapter 15 — Prints, motifs and surface treatments](11-motifs-and-surface-treatments.md) · [Chapter 16 — Styling and layering](12-styling-and-layering.md) · [Chapter 17 — Collection composition, sequence and analysis](13-collection-composition-and-sequence.md) · [Chapter 18 — Beauty and grooming](14-beauty-and-grooming.md) · [Status and history](#status-and-history)
 
 ## How to use the method
 
@@ -60,6 +60,7 @@ Start from a canonical look and retain the source position, view and time or sta
 | What changed it? | One supported operation linked to its substrate and physical result (D90, D122–D124) | An embossed flower supports both a relief observation and a decorative motif. The operation counts once. |
 | What appears in this view? | Color field, motif marks, ground and openings at a stated time (D94, D102, D120) | Count each pixel once in an exclusive projected partition. Overlapping material contributions answer a separate question. |
 | How is it worn? | A relationship between specified participants in a region and state (D135–D146) | The same pair may repeat a color while contrasting in texture. One inverse description adds no relationship. |
+| How does beauty contribute? | A regional observation linked to a wearer, state and treatment or visible effect (D181–D216) | Preserve the complete configuration, its relationships and its local variants without duplicating the appearance. |
 
 For the primary standardized comparison of visible coverage, calculate each eligible look’s share and average those shares with equal weight. Report pooled area separately. Give the denominator and uncertainty for each result. Compare all usable evidence with matched views under D61. Keep ordinary absence, unresolved visibility and inapplicability separate under D38 and D44.
 
@@ -95,7 +96,7 @@ Each ID opens the relevant rule. The chapters give the reasoning, visual clues, 
 | [D15 Hybrid identity](02-garments.md#d15-hybrid-identities) | Separate finished identity, contributing forms, documented origins and transformation. |
 | [D16 Design transformations](02-garments.md#d16-design-transformations) | Measure identifiable operations independently across garment groups. |
 | [D17 Ambiguous boundaries](02-garments.md#d17-ambiguous-garments) | Keep the deepest supported observation at each level and state what would resolve the dispute. |
-| [D18 Measurement units](02-garments.md#d18-three-measures-of-prevalence) | Distinguish prevalence of physical garments, visible forms and features. |
+| [D18 Measurement units](02-garments.md#d18-three-measures-of-prevalence) | Specify the qualifying physical garment, form or feature and the unit counted. Report look and item rates separately. |
 
 ### Footwear
 
@@ -137,7 +138,7 @@ Each ID opens the relevant rule. The chapters give the reasoning, visual clues, 
 | [D37 Visibility](04-evidence-and-reliability.md#d37-judge-visibility-for-each-feature) | Judge sufficiency per feature and preserve the reason a view is limited. |
 | [D38 Absence](04-evidence-and-reliability.md#d38-distinguish-absence-from-uncertainty) | Require adequate negative evidence. Keep unknown, unexamined and inapplicable distinct. |
 | [D39 Identification levels](04-evidence-and-reliability.md#d39-separate-five-levels-of-identification) | Assess detection, identity, classification, attributes and construction separately. |
-| [D40 Visual inspection](04-evidence-and-reliability.md#d40-inspect-seek-evidence-and-verify-independently) | Separate discovery, regional checks, targeted examination, retrieval and verification. |
+| [D40 Visual inspection](04-evidence-and-reliability.md#d40-inspect-seek-evidence-and-verify-independently) | Separate discovery, regional checks including beauty and grooming, targeted examination, retrieval and verification. |
 | [D41 Automatic acceptance](04-evidence-and-reliability.md#d41-calibrate-acceptance-by-feature) | Require feature-specific calibration and permit a broader answer or abstention. |
 | [D42 Independent evaluation](04-evidence-and-reliability.md#d42-validate-against-independent-observations) | Measure errors, missing items, specificity, coverage and human work against independent observations. |
 | [D43 Human involvement](04-evidence-and-reliability.md#d43-escalate-only-decisions-that-benefit-from-judgment) | Reserve owner decisions for consequential, resolvable disputes and recurring or novel rule gaps. |
@@ -324,7 +325,60 @@ Each ID opens the relevant rule. The chapters give the reasoning, visual clues, 
 | [D179 Priorities](13-collection-composition-and-sequence.md#d179-prioritize-findings-and-review-separately) | Rank readiness for synthesis separately from the value of further investigation. |
 | [D180 Synthesis](13-collection-composition-and-sequence.md#d180-synthesize-findings-with-traceable-evidence) | Connect conclusions to evidence, scope, limitations and alternatives. Reassess dependent findings after revisions. |
 
+### Chapter 18 — Beauty and grooming
+
+[Regional observations, styling and collection analysis](14-beauty-and-grooming.md) · [Matched cases](05-visual-cases.md#beauty-and-grooming-in-chapter-18)
+
+| Decision | Agreed rule |
+|---|---|
+| [D181 Beauty observations](14-beauty-and-grooming.md#d181-locate-each-observation-on-an-appearance) | Link each claim to the wearer within a look, the region, side, state and supporting views. |
+| [D182 Regional hair](14-beauty-and-grooming.md#d182-describe-hair-as-a-composition-of-regions) | Separate hair geometry, arrangement, texture, color, finish and behavior. |
+| [D183 Attribution](14-beauty-and-grooming.md#d183-separate-appearance-from-documented-intervention) | Track effects, techniques, products, credited roles and interpretation at their supported scopes. |
+| [D184 Spanning treatments](14-beauty-and-grooming.md#d184-trace-effects-across-regional-boundaries) | Preserve local readings and the continuity or separation of a larger effect. |
+| [D185 Whole appearance](14-beauty-and-grooming.md#d185-connect-beauty-to-the-styled-appearance) | Compare local effects, their relationships and their contribution to the complete look. |
+| [D186 Beauty evidence](14-beauty-and-grooming.md#d186-determine-what-each-view-can-resolve) | Inspect each relevant region independently and preserve unseen or unexamined opportunities. |
+| [D187 Parting and edges](14-beauty-and-grooming.md#d187-map-parting-and-direction-by-section) | Trace part lines, directional changes, hairline edges, fringe and loose sections. |
+| [D188 Hair proportions](14-beauty-and-grooming.md#d188-measure-visible-hair-extent-and-fullness) | Keep endpoints, projected outline and regional volume separate from physical length and cut. |
+| [D189 Hair texture](14-beauty-and-grooming.md#d189-separate-strand-pattern-from-visible-structure) | Map bend, grouping and constructed forms independently along the hair. |
+| [D190 Hair arrangement](14-beauty-and-grooming.md#d190-identify-gathering-and-fastening) | Distinguish gathering, position, visible restraint and accessory ownership. |
+| [D191 Hair color and finish](14-beauty-and-grooming.md#d191-map-color-and-finish-along-the-hair) | Compare roots, lengths and ends across lighting and distinguish color fields from reflections. |
+| [D192 Hair motion](14-beauty-and-grooming.md#d192-follow-hair-through-movement) | Track the movement of anchored and free sections and distinguish recurring features from arrangements. |
+| [D193 Complexion coverage](14-beauty-and-grooming.md#d193-distinguish-complexion-extent-from-concealment) | Map visible extent, local evenness, apparent coverage and demonstrated concealment separately. |
+| [D194 Complexion finish](14-beauty-and-grooming.md#d194-assess-complexion-finish-by-region) | Separate diffuse, reflective and particulate effects across views and lighting. |
+| [D195 Blush and contour](14-beauty-and-grooming.md#d195-map-blush-and-modeling-effects) | Trace hue, placement, direction and transition of blush, highlight and contour effects. |
+| [D196 Eye geometry](14-beauty-and-grooming.md#d196-trace-eye-fields-and-graphic-lines) | Separate filled areas, individual strokes, negative space and apparent eye shape. |
+| [D197 Brows](14-beauty-and-grooming.md#d197-separate-brow-visibility-from-brow-design) | Describe hair, apparent outline and drawn or attached marks separately. |
+| [D198 Lashes and lid state](14-beauty-and-grooming.md#d198-resolve-lashes-and-eye-illusions) | Record upper and lower lash effects, graphics, lid state and physical additions independently. |
+| [D199 Lip geometry](14-beauty-and-grooming.md#d199-trace-the-lip-perimeter-and-mouth-seam) | Preserve upper and lower boundaries, graphic outline and apparent shape separately from the opening. |
+| [D200 Lip surfaces](14-beauty-and-grooming.md#d200-describe-lip-fill-and-finish) | Map color, distribution, edge and reflectance in the outline and interior. |
+| [D201 Makeup composition](14-beauty-and-grooming.md#d201-measure-local-contrast-and-combinations) | Use matched references for local contrasts and require joint evidence for a complete configuration. |
+| [D202 Facial hair](14-beauty-and-grooming.md#d202-map-facial-hair-and-its-configuration) | Preserve region, density, visible length, outline, styling, color and movement. |
+| [D203 Grooming evidence](14-beauty-and-grooming.md#d203-distinguish-facial-hair-from-simulation) | Separate visible fibers, shadow, graphic simulation and attributed grooming. |
+| [D204 Nail geometry](14-beauty-and-grooming.md#d204-measure-each-visible-nail) | Separate hands, feet, sides and digits before comparing shape, length and construction. |
+| [D205 Nail surfaces](14-beauty-and-grooming.md#d205-decompose-manicure-and-pedicure-surfaces) | Describe field, tip, base, perimeter, color, opacity, finish, texture and decoration. |
+| [D206 Nail attachments](14-beauty-and-grooming.md#d206-identify-extensions-and-moving-ornaments) | Trace support, projection and movement across nails, rings, gloves and ornaments. |
+| [D207 Manicure configurations](14-beauty-and-grooming.md#d207-count-nails-and-complete-configurations) | Separate digit, hand, foot, look and arrangement measures with explicit unknowns. |
+| [D208 Body surfaces](14-beauty-and-grooming.md#d208-map-body-finish-and-markings) | Locate reflective treatments, color fields, graphics, ornaments, relief and visible hair styling. |
+| [D209 Surface and intervention](14-beauty-and-grooming.md#d209-identify-the-surface-carrying-an-effect) | Distinguish skin, textile, pigment, hair, attached objects and unresolved supports. |
+| [D210 Experimental beauty](14-beauty-and-grooming.md#d210-describe-experimental-treatments-across-domains) | Record geometry, material, placement, construction, movement and composition for novel effects. |
+| [D211 Beauty relationships](14-beauty-and-grooming.md#d211-identify-the-participants-in-each-relationship) | Link a defined region to a garment, component or accessory within the same styled state. |
+| [D212 Agreement and contrast](14-beauty-and-grooming.md#d212-compare-coordination-by-attribute) | Preserve match, echo, continuation, repetition, interruption and contrast on independent dimensions. |
+| [D213 Physical interaction](14-beauty-and-grooming.md#d213-distinguish-overlap-from-contact-and-support) | Separate projected intersection, contact, load, restraint and attachment. |
+| [D214 Changing relationships](14-beauty-and-grooming.md#d214-follow-interactions-through-time) | Separate viewpoint, movement, persistent arrangement and supported reconfiguration. |
+| [D215 Composition change](14-beauty-and-grooming.md#d215-measure-the-contribution-to-the-whole-look) | Measure how beauty changes the visible outline, palette, rhythm and emphasis. |
+| [D216 Styling scope](14-beauty-and-grooming.md#d216-attribute-styling-decisions-at-the-supported-scale) | Separate artist direction, outfit pairing, wearer adaptation and reuse across changes. |
+| [D217 Coverage and prevalence](14-beauty-and-grooming.md#d217-measure-eligibility-and-beauty-coverage) | Report the unit, opportunity, evidence, resolved share and bounds for each beauty proposition. |
+| [D218 Beauty families](14-beauty-and-grooming.md#d218-group-treatments-and-variants) | Measure recurring components, configurations, shared directions, variants and exceptions independently. |
+| [D219 Sequence relationships](14-beauty-and-grooming.md#d219-compare-beauty-and-clothing-sequences) | Track aligned changes, offsets, overlaps, persistent treatments and returns. |
+| [D220 Pairing comparisons](14-beauty-and-grooming.md#d220-test-the-scale-of-coordination) | Compare observed pairings with feasible alternatives preserving relevant frequencies and sections. |
+| [D221 Automated extraction](14-beauty-and-grooming.md#d221-automate-proposals-with-explicit-abstention) | Separate region localization, measurements, relationship checks and calibrated acceptance. |
+| [D222 Independent evaluation](14-beauty-and-grooming.md#d222-validate-beauty-findings-independently) | Audit whole looks and skipped regions, then trace errors into counts, sequence and conclusions. |
+
 ## Status and history
+
+**14 December 2026 · Edition 5.** Eugenia approved D181–D222. [Chapter 18](14-beauty-and-grooming.md) and its [visual cases](05-visual-cases.md#beauty-and-grooming-in-chapter-18) cover beauty and grooming, interactions with clothing, and collection-level analysis. The D40 inspection sweep now includes dedicated beauty checks. D42 applies exposure tracking across the full development record. Earlier item reviews alone cannot establish completion of those checks.
+
+**Clarifications.** D18 names the qualifying trait separately from the unit counted in D93 and D129. D28, D139 and D144 now identify observable-only rates as conditional and retain unresolved eligible units under D44 and D148. These edits clarify the existing denominators. They do not alter earlier example counts. D01–D180 retain their IDs. No decision is superseded.
 
 **14 December 2026 · Edition 4.** Eugenia approved D151–D180. [Chapter 17](13-collection-composition-and-sequence.md) covers composition and order (D151–D156), sections and returns (D157–D162), diversity and similarity (D163–D168), design families and transformation pathways (D169–D174), and automated discovery, validation and synthesis (D175–D180). The [casebook](05-visual-cases.md#collection-analysis-in-chapter-17) adds matched development passages. D01–D150 retain their numbers and definitions. No decision is superseded.
 
@@ -361,7 +415,12 @@ Each ID opens the relevant rule. The chapters give the reasoning, visual clues, 
 | D163–D168 | Yes | Diversity, concentration, similarity, contribution and fair comparison | Coverage, definitions, weighting and matching sensitivity require study for each comparison. |
 | D169–D174 | Yes | Family membership, variants, transformations, pathways and validation | Individual groupings remain provisional. No family matching performance has been established. |
 | D175–D180 | Yes | Systematic and exploratory analysis, statistical safeguards, validation and evidence-linked synthesis | No automated discovery system, calibrated ranking or independent benchmark is implied. |
+| D181–D192 | Yes | Regional evidence, attribution, hair styling, geometry and movement | The matched appearances are development cases. Geometry and motion require comparable views. |
+| D193–D201 | Yes | Complexion, eyes, brows, lashes, lips and local contrast | Selected within-image comparisons establish no product or general threshold. |
+| D202–D210 | Yes | Facial hair, nail configurations, body treatments and experimental effects | Fine detail, attachment and application claims require feature-specific evidence. |
+| D211–D216 | Yes | Interaction, coordination, movement, contribution and attributed choices | No validated coordination score or inferred creative intent. |
+| D217–D222 | Yes | Eligibility, families, sequence, comparison models, detection and validation | Worked calculations and prototype checks cannot certify detection or independent generalization. |
 
 **Validation record.** No independent benchmark result has been entered for this edition. The visual cases are teaching examples. Future results should identify the evaluated decision and feature, method revision, evidence, independent reference population, uncertainty and review cost. Record changes and supersession under D45, leaving the original reasoning traceable.
 
-**Scope of this edition.** The approved methodology extends through Chapter 17. Beauty and grooming remain outside this edition. This edition changes no software, inventory records or review status. The [software README](../README.md) describes the existing inventory. Its draft terms may differ from the accepted methodology.
+**Scope of this edition.** The approved methodology extends through Chapter 18. This edition records research definitions and development examples. It makes no changes to the production inventory, software or review status. The [software README](../README.md) describes the existing inventory. Its draft terms may differ from the accepted methodology.

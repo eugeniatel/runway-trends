@@ -1115,7 +1115,7 @@ Use the following core measurement system.
 | Measure | Numerator | Denominator |
 |---|---|---|
 | Look prevalence | Distinct looks containing the trait | Eligible looks |
-| Garment prevalence | Distinct physical garments containing the trait | Eligible garments |
+| Garment prevalence (item unit) | Distinct physical garments containing the trait | Eligible garments |
 | Category prevalence | Eligible items of a category containing the trait | Eligible items in that category |
 | Component prevalence | Components containing the trait | Eligible components of the specified kind |
 | Application frequency | Supported material applications | Declared application population or looks |

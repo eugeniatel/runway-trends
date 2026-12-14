@@ -664,7 +664,7 @@ The unequal coverage is observable. A one-shoulder cut, deliberate displacement 
 
 ### Counting and validation
 
-Use eligible receiving boundaries for tuck analysis, compatible collar-layer pairs for collar projection, and observable shoulder sides for shoulder presentation.
+Use eligible receiving boundaries for tuck analysis, compatible collar-layer pairs for collar projection, and eligible shoulder sides for shoulder presentation. A rate limited to observable sides must state that restriction. Report coverage, unresolved eligible sides and D44 bounds separately.
 
 Geometric measurement should use boundary paths and body landmarks. Verify continuity across turns, occlusion and changing poses. Negative cases require sufficient visibility of the corresponding edges.
 
@@ -1080,7 +1080,7 @@ In [Margiela look 1](https://www.vogue.com/fashion-shows/spring-2027-ready-to-we
 
 Use look prevalence, accessory appearances, established independent objects, component positions, sides and eligible accessory-to-garment pairs.
 
-For example, the rate of gloves worn over sleeves should use observable glove–sleeve interfaces. A sleeveless look is inapplicable to that particular comparison.
+For gloves worn over sleeves, count eligible glove–sleeve interfaces. A sleeveless look is inapplicable. An established interface concealed by another layer remains eligible but unresolved. Report the conditional rate among resolved interfaces alongside coverage and the bounds for all eligible interfaces under D44. If eligibility itself is unclear, compare the plausible populations under D148.
 
 Evaluate whether small accessories are missed and whether multiple visible pieces become incorrectly counted as independent objects. Inspect fine detail photography and moving contact points whenever available.
 
@@ -1376,6 +1376,8 @@ Styling research requires several eligible populations.
 | How often is a configuration changed during the walk? | Qualifying transitions. | Comparable observed walks, strides or exposure time. |
 
 For each pair-based question, record each eligible pair once. Use the same unit for numerator and denominator. Retain unresolved pairs in the bounds under D44. A separate look-level measure can collapse several qualifying pairs to one appearance. For transitions per unit of time, report an event rate and its observation interval.
+
+A rate among observable opportunities is conditional on visibility. Record whether a visible opportunity could actually be classified. Report the number observable, the number resolved and the number eligible separately, as in D28, D139, D144 and [D217](14-beauty-and-grooming.md#d217-measure-eligibility-and-beauty-coverage).
 
 ### Eligibility and observability must remain separate
 

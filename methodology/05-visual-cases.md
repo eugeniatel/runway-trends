@@ -212,3 +212,55 @@ Trace florals from the upper field in [56](https://www.vogue.com/fashion-shows/s
 The [film from 5:44 to 5:55](https://www.youtube.com/watch?v=NzugbziywSs&t=344s) helps trace a partially covered blue edge under the jacket in 34 and the exposed shoulder and pocket of the yellow front in 35. [NOWFASHION 036](https://nowfashion.com/media/maison-margiela-ready-to-wear-spring-summer-2027-paris-runway-look-036) corresponds to Vogue 35. Count that as another view of one appearance.
 
 Challenge the match with similar button spacing on the dark front in [4](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#4) and the broader V-shaped comparison in [51](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#51). Four buttons alone have limited identifying value. Preserve three candidate appearances for the narrower comparison. Compare a shared front treatment with separate designs pending better evidence of the sides, back and joins. The sequence alone cannot establish a common cut or a development path from tan to blue to yellow.
+
+## Beauty and grooming in Chapter 18
+
+[Chapter 18](14-beauty-and-grooming.md) · [Evidence rules](04-evidence-and-reliability.md) · [Color measurements](10-color.md)
+
+These are development cases. The positions below use Vogue's separate collection and detail galleries and the corresponding house film. A replay, a detail and a front photograph can all refer to the same appearance. Keep photographer, publisher, framing and time distinct. Do not count separate publication as independent confirmation or infer prevalence from this selection.
+
+### Similar fronts and different backs · D181–D192
+
+| Evidence | What to follow | Limit and counting consequence |
+|---|---|---|
+| [Detail 1](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/details#1) and [0:16](https://www.youtube.com/watch?v=NzugbziywSs&t=16s) against [position 23](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#23) and [3:59](https://www.youtube.com/watch?v=NzugbziywSs&t=239s) | Compare the swept fronts, then follow the hair behind the head. Loose lengths fall over the coat at 1. At 23 the lengths converge into a low tail. | Two examples of a swept front. One supported low ponytail in the pair. Keep the fastening mechanism open. |
+| [39 at 6:34](https://www.youtube.com/watch?v=NzugbziywSs&t=394s) and [43 at 7:12–7:14](https://www.youtube.com/watch?v=NzugbziywSs&t=432s) | Compare the visible short nape with the low ponytail and wavier ends. | Retain visible extent and bend pattern. The front alone cannot resolve either rear arrangement or establish a cut. |
+| [Position 52](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#52), [NOWFASHION 052](https://nowfashion.com/media/maison-margiela-ready-to-wear-spring-summer-2027-paris-runway-look-052) and [rear at 8:38–8:40](https://www.youtube.com/watch?v=NzugbziywSs&t=518s) | A central part and smooth sides lead to loose lengths with visible bends. A line crosses the back of the head. | The line leaves attachment unresolved. The main hair edge is about seven tenths of the projected shoulder-to-waist span below the shoulder reference in three selected rear frames. One appearance, no inference of physical length. |
+
+[Vogue France](https://www.vogue.fr/article/defile-maison-margiela-maquillage-fashion-week-paris-printemps-ete-2027) and [Dazed](https://www.dazeddigital.com/beauty/article/71129/1/paris-fashion-week-ss27-best-beauty-looks) discuss makeup reaching the hairline. Use their reports to seek a boundary across skin and roots. An unexamined hairline cannot inherit the general direction.
+
+### Eyes, complexion and the upper lip · D193–D203
+
+At [31 in the walk](https://www.youtube.com/watch?v=NzugbziywSs&t=313s), [in profile](https://www.youtube.com/watch?v=NzugbziywSs&t=316s) and [during the finale](https://www.youtube.com/watch?v=NzugbziywSs&t=655s), compare the angled dark eye extensions, pale contrasting fields and upper-lip contour. The lip edge is visible. The images do not resolve fine fibers well enough to establish a moustache, stubble, shaving or simulation. Record a contour and leave those separate questions unresolved. A sharper matched oblique view is more informative than another copy of the finale.
+
+Compare [44 at 7:16](https://www.youtube.com/watch?v=NzugbziywSs&t=436s) and [52 at 8:37](https://www.youtube.com/watch?v=NzugbziywSs&t=517s) with [detail 16](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/details#16). Inspect cheeks, brows, upper and lower lash boundaries and mouth separately. A low-contrast brow is compatible with several interventions. A missing lip tag at [NOWFASHION 052](https://nowfashion.com/media/maison-margiela-ready-to-wear-spring-summer-2027-paris-runway-look-052) cannot negate a visible outline and interior fill. [Hodakova SS27](https://www.vogue.com/article/hodakova-ss27-beauty-interview) supplies a boundary case where apparent eyes and lid state need separate readings.
+
+### Local contrast and garment coordination · D201, D212 and D215
+
+At 52 the lip field and the two pink shoulder folds give a broad color echo with a difference in lightness. Each reading below uses the median pixel lightness in a 3 × 3 patch after sRGB conversion to OKLab under D100. Coordinates are zero-based (x, y) from the top left. Left and right here describe image coordinates. Recheck alignment if the source is resized or recropped.
+
+| Source and dimensions | Lower lip, center and L | Image-left shoulder, center and L | Image-right shoulder, center and L |
+|---|---|---|---|
+| [Vogue detail 16](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/details#16), 640 × 960 | (270, 217) 0.711 | (155, 329) 0.883 | (397, 331) 0.848 |
+| [Vogue collection 52](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#52), 960 × 1440 | (505, 210) 0.662 | (386, 296) 0.869 | (607, 303) 0.850 |
+| [NOWFASHION 052](https://nowfashion.com/media/maison-margiela-ready-to-wear-spring-summer-2027-paris-runway-look-052), 933 × 1400 | (491, 204) 0.650 | (375, 286) 0.868 | (590, 293) 0.851 |
+
+The lip sample stays darker than both shoulder samples in each image when every center shifts independently by up to one pixel horizontally and vertically. Some bright garment channels approach clipping. Preserve the ordering only for these samples. Three views support a single pairing. Neither an exact physical shade nor an intentional match follows.
+
+For a different comparison, keep the same lip centers and sample flanking skin on the same row at ±27 pixels for the detail and ±24 for the two full views. Use the mean of the two patch medians as a local reference, keeping both readings. At 52 the lip center is darker than both sides in each image. Compare [detail 1](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/details#1) at (328, 245) ±27 and [NOWFASHION 001](https://nowfashion.com/media/maison-margiela-ready-to-wear-spring-summer-2027-paris-runway-look-001) at (474, 193) ±24 with the same respective image sizes. At 1 the references differ substantially. Check shadow and pose before comparing contrast across looks.
+
+### Nail color and the scope of a credit · D183, D204–D207 and D217
+
+[Detail 5](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/details#5) shows a short pale thumbnail against the olive clutch in [19](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#19). The grip conceals the other nail surfaces. Use [detail 17](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/details#17) with [54](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#54), matched by the woven hem and multicolored bow. Four toenails on the foreground foot appear pale. Red is visible on the bow. [Another shoe at 8:43–8:45](https://www.youtube.com/watch?v=NzugbziywSs&t=523s) shows why a moving strap is a poor proxy for nail color.
+
+The [show credits](https://fashiontube.org/v/NzugbziywSs) name Cam Tran. [Manucurist, 15 October 2026](https://www.manucurist.com/en/blogs/journal/ongles-par-manucurist-fashion-week-paris), describes soft matte pink on hands and bright red on toes. That account has show scope. For bright red on the five foreground toenails in detail 17, four resolved negatives and one obscured nail give 0/4 among resolved nails, 4/5 coverage and 0/5–1/5 possible positives in that view. “Any bright red on that foot” remains unresolved. Bare nails, individual products and exceptions to a documented application require separate evidence.
+
+### Markings, support and cross-region effects · D208–D210
+
+In [35](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#35), dark imagery reaches below both yellow sleeves. Preserve one appearance and two marked upper-arm regions. The sleeves conceal the extent above their edges. Investigate surface continuity across a turn and seek specific preparation records. [Rodarte body painting](https://www.vogue.com/article/vd-backstage-buzz-maori-ink-at-rodarte) and [Margiela's 1989 net shirt](https://www.metmuseum.org/art/collection/search/781940) show why a similar visible motif can have different supports. At 35 the timing, permanence and show-specific intervention remain open.
+
+### Hair across the collar · D211–D216 and D221–D222
+
+In [11](https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/maison-martin-margiela/slideshow/collection#11), compare [1:57](https://www.youtube.com/watch?v=NzugbziywSs&t=117s), [1:59](https://www.youtube.com/watch?v=NzugbziywSs&t=119s) and [10:50](https://www.youtube.com/watch?v=NzugbziywSs&t=650s). Follow the white collar point against the black lapel. The side view shows hair over the neckline. On the returning wearer, dark tips interrupt the white point on image left. Keep the foreground passerby separate. At [47 in profile](https://www.youtube.com/watch?v=NzugbziywSs&t=471s) the turned ends clear the rear coat edge in the selected view.
+
+The changing overlap at 11 supports a regional relationship. Leave physical restraint, a tuck and deliberate rearrangement unresolved. Test a detector against the occluded edge and the foreground crossing. Matching the finale to the walk should change the evidence, never the number of appearances. A view-specific gap at 47 cannot settle the entire walk.

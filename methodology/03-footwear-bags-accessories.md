@@ -268,7 +268,7 @@ Use the wearer’s left and right when orientation is clear. If an image may be 
 | Multiple ornaments on one side | Count distinguishable elements, then assess links or shared supports before assigning physical pieces. |
 | Neither side adequately seen | Use “not observable” or “indeterminate” according to D38. A blank inventory cannot establish absence. |
 
-The same reasoning applies to shoes, gloves and paired wrist or arm ornaments. A look contributes once to a presence measure. A side-based assessment counts observable sides. Symmetry requires comparable evidence for both sides. Keep any claim about the commercial set separate.
+The same reasoning applies to shoes, gloves and paired wrist or arm ornaments. A look contributes once to a presence measure. For all eligible sides retain hidden or unresolved sides under D44. Label a rate among resolved sides as conditional and show its coverage. A clearly visible side can still be indeterminate for the feature. Symmetry requires comparable evidence for both sides. Keep any claim about the commercial set separate.
 
 ## D29 Distinguish integrated, detachable, independent and unresolved components
 

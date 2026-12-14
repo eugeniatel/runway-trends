@@ -107,7 +107,7 @@ Retain the source, visual cue and competing explanation for each consequential c
 These are research responsibilities. No particular model, service or software is prescribed.
 
 1. **Prepare evidence.** Match views, remove redundant counting, select useful frames and assess visibility. Keep the original available within usage permissions. Magnification may help inspection. Generative enhancement cannot establish a seam or texture missing from the original.
-2. **Discover objects twice.** Start with an unrestricted inventory of the entire look. Independently inspect the predefined regions below, including regions where nothing was suggested. Reconcile omissions, overlaps and duplicate detections.
+2. **Inspect objects and effects twice.** Start with an unrestricted inventory of the entire look. Independently inspect the predefined regions below, including regions where nothing was suggested. Reconcile omissions, overlaps and duplicate detections.
 3. **Isolate and reconnect.** Examine the object, its boundaries and its components closely. Return to the wider view to trace paths, coverage and attachment. A cropped hand can hide whether a ring is part of a clutch.
 4. **Ask one feature question at a time.** Check the decisive cue, plausible alternatives and permitted fallback. Toe exposure, outline and division each require their own answer.
 5. **Seek the missing evidence.** Retrieve an appropriate permitted view, frame or attributed record. Stop when resolved, when relevant sources are exhausted or when remaining uncertainty cannot materially affect the intended result. Record what is still open.
@@ -118,14 +118,21 @@ These are research responsibilities. No particular model, service or software is
 | Region | Sweep for | Boundary to inspect |
 |---|---|---|
 | Head and hair | Headwear, coverings and hair ornaments | Constructed crown, tied textile, hair arrangement or garment hood |
+| Hair by region | Part, fringe, roots, lengths, texture, color, gathering, ends and motion | Hidden nape, highlight versus color field, accessory versus fastener |
 | Ears and face | Each ear, cuffs, suspended objects, glasses, veils, masks | Hair occlusion, opposite side, eyewear attachment |
+| Complexion and eyes | Regional finish, blush, contour, lids, brows, lashes and graphic extensions | Lighting versus field, eye state versus drawn imagery, hairline continuity |
+| Mouth and facial hair | Perimeter, fill, seam, upper lip, cheeks, jaw, chin and sideburns | Shadow, pigment, visible fiber and attached piece |
+| Exposed body regions | Finish, markings, additions, projection, hair styling and interactions | Skin, transparent textile, simulated exposure, moving ornament and attribution |
 | Neck and shoulders | Necklaces, scarves, collars, capes, handles and straps | Neckline trim versus separate object, origin of each strap |
 | Torso and back | Layers, apertures, inserted panels, yokes and fastenings | Apparent versus physical openings, front-to-back continuity |
 | Arms and wrists | Sleeve ends, glove edges, bracelets, cuffs and watches | Independent boundary and visible dial or mechanism |
 | Hands and carried objects | Rings, handles, charms, containers and props | Attachment to body versus bag, container versus assembly |
+| Fingernails and toenails | Each visible digit, shape, fill, decoration and projected extension | Grip, glove, toe opening, strap, nail cap and ring |
 | Waist and hips | Ties, belts, waistbands, closures and garment joins | Free ends, separate edges, tension and overlap |
 | Legs | Division, skirt panels, hosiery and underlayers | Crotch or separate leg paths, open textile and physical continuity |
 | Ankles and feet | Anklets, ties, footwear, toe, sole, heel and shaft | Exposed toes versus division, separate gaiter versus boot |
+
+For [Chapter 18](14-beauty-and-grooming.md) inspect each applicable beauty feature independently of the object sweep. A completed shoe check does not establish a nail inspection. Retain “not examined” when no check was made, “not observable” where the needed view is unusable and “indeterminate” for genuinely ambiguous evidence.
 
 ### Choose the next view by the unresolved cue
 
@@ -156,6 +163,8 @@ Evaluate **visibility**, **diagnostic cues**, **competing explanations**, **cros
 A method validated for bag presence has no implied authority to identify bag models, absence, exact fiber content or attachment. Assess positives and negatives separately. Report error together with the share answered. A method can look accurate by declining every difficult case. Reassess after consequential changes to source quality, feature definition, model or collection. Until tested, retain machine suggestions as drafts.
 
 ## D42 Validate against independent observations
+
+Before splitting examples, record prior use by feature, appearance, capture and related family across chapters, casebooks, development exercises and prior drafts. Keep linked views and derivatives together. Leave uncertain exposure unverified. For an unfamiliar-design test, separate the relevant families. For a sequence claim reserve complete independent sequences. See [D222](14-beauty-and-grooming.md#d222-validate-beauty-findings-independently).
 
 **Reference design.** Develop rules using named difficult cases, including those in the [casebook](05-visual-cases.md). Reserve a separate random selection of whole looks for evaluation. Keep all photographs, crops and frames of one look together. Keep near-identical designs together when measuring performance on unfamiliar designs. Never score examples used to tune a rule as independent confirmation.
 
