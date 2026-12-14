@@ -1,10 +1,12 @@
 # Runway research methodology
 
-**Edition 2 · 14 December 2026 · Decisions D01–D68 accepted by Eugenia**
+**Edition 3 · 14 December 2026 · Decisions D01–D150 accepted by Eugenia**
 
 The first research question is how a single house composed one collection. Start with Maison Margiela mainline ready-to-wear, Spring/Summer 2027. Describe the objects, their visible forms and the relationships between them. Then measure what recurs, what varies and where it occurs in the sequence. A broader claim about the house requires comparable collections over time.
 
-[Upper-body garments](01-upper-body.md) · [Other garments and transformations](02-garments.md) · [Footwear, bags and accessories](03-footwear-bags-accessories.md) · [Evidence and reliability](04-evidence-and-reliability.md) · [Visual cases](05-visual-cases.md) · [Chapter 11 — Silhouette, fit, volume and proportions](06-silhouette-fit-volume-proportions.md) · [Shared statistical framework](07-statistical-inference.md) · [Status and history](#status-and-history)
+[Upper-body garments](01-upper-body.md) · [Other garments and transformations](02-garments.md) · [Footwear, bags and accessories](03-footwear-bags-accessories.md) · [Evidence and reliability](04-evidence-and-reliability.md) · [Visual cases](05-visual-cases.md) · [Chapter 11 — Silhouette, fit, volume and proportions](06-silhouette-fit-volume-proportions.md) · [Shared statistical framework](07-statistical-inference.md)
+
+[Chapter 12 — Garment construction and design details](08-construction-and-details.md) · [Chapter 13 — Materials and textiles](09-materials-and-textiles.md) · [Chapter 14 — Color and color relationships](10-color.md) · [Chapter 15 — Prints, motifs and surface treatments](11-motifs-and-surface-treatments.md) · [Chapter 16 — Styling and layering](12-styling-and-layering.md) · [Status and history](#status-and-history)
 
 ## How to use the method
 
@@ -45,6 +47,22 @@ The [look 4 example](05-visual-cases.md#garments-and-transformations) shows why 
 | Visual, attributed and interpretive evidence | Distinguish what is visible, what a named source reports at a stated scope and what the analyst proposes it means. Do not promote a collection statement to an item fact without a match. |
 
 The combined approach draws on the terminology work of [ICOM Costume](https://costume.mini.icom.museum/publications-2/terminology/), [Fashionpedia's localized clothing attributes](https://fashionpedia.github.io/home/index.html) and [contemporary product terminology](https://shopify.github.io/product-taxonomy/releases/2026-08/). The decisions below define the project's own conventions.
+
+### Connect the same observations across chapters
+
+Start from a canonical look and retain the source position, view and time or state. Identify the visible form, region, side and component. Link these to a physical owner when supported. An unresolved owner can still have measurable features. Use the same identifiers when describing materials, color, motifs and styling.
+
+| Question about a surface | Record once | Reuse in other analyses |
+|---|---|---|
+| Which part is this? | Component or visible region and the evidence for its boundaries (D69–D73) | Location, relationship and host attribution |
+| What occupies it? | Material application, constituents and structural evidence (D79–D86) | Several designs may occur on one substrate. One artwork may cross different materials. |
+| What changed it? | One supported operation linked to its substrate and physical result (D90, D122–D124) | An embossed flower supports both a relief observation and a decorative motif. The operation counts once. |
+| What appears in this view? | Color field, motif marks, ground and openings at a stated time (D94, D102, D120) | Count each pixel once in an exclusive projected partition. Overlapping material contributions answer a separate question. |
+| How is it worn? | A relationship between specified participants in a region and state (D135–D146) | The same pair may repeat a color while contrasting in texture. One inverse description adds no relationship. |
+
+For the primary standardized comparison of visible coverage, calculate each eligible look’s share and average those shares with equal weight. Report pooled area separately. Give the denominator and uncertainty for each result. Compare all usable evidence with matched views under D61. Keep ordinary absence, unresolved visibility and inapplicability separate under D38 and D44.
+
+For an example that uses all five new chapters, follow [the matched cases](05-visual-cases.md#matched-cases-across-chapters-1216). A numerical result for one photograph is an illustration of the measurement protocol. It cannot on its own establish performance across a collection.
 
 ## Decision register
 
@@ -163,7 +181,124 @@ Each ID opens the relevant rule. The chapters give the reasoning, visual clues, 
 | [D67 Discovery and confirmation](07-statistical-inference.md#d67-separate-exploration-from-confirmation) | Disclose the search, control multiple comparisons where appropriate and use independent evidence for confirmation. |
 | [D68 Meaningful stability](07-statistical-inference.md#d68-test-meaningful-stability) | Justify equivalence bounds in advance. Assess stability separately from evidence of change. |
 
+### Chapter 12 — Garment construction and design details
+
+| Decision | Agreed rule |
+|---|---|
+| [D69 Component relationships](08-construction-and-details.md#d69-trace-components-and-their-relationships) | Trace geometry, placement, attachment, continuity and function independently across views. |
+| [D70 Lines and joins](08-construction-and-details.md#d70-distinguish-lines-stitching-joins-and-function) | Count visible lines, stitch rows and physical joins separately and verify their roles. |
+| [D71 Shaping](08-construction-and-details.md#d71-identify-shaping-techniques-by-their-endpoints) | Trace intake, termination and release while distinguishing technique from resulting form. |
+| [D72 Fabric treatments](08-construction-and-details.md#d72-describe-fabric-treatments-and-movement) | Follow folds and fullness across regions and movement while preserving uncertain mechanisms. |
+| [D73 Component identity](08-construction-and-details.md#d73-identify-components-and-their-visual-substitutes) | Distinguish component identity, substitution, simulation and the effect of combining parts. |
+| [D74 Openings and hardware](08-construction-and-details.md#d74-separate-openings-hardware-and-use) | Verify opening, state, fastening mechanism, pocket access and demonstrated function independently. |
+| [D75 Edges](08-construction-and-details.md#d75-distinguish-edge-shape-and-finish) | Record edge geometry, termination, trim, fraying and securing stitches separately. |
+| [D76 Concealed supports](08-construction-and-details.md#d76-separate-shape-retention-from-internal-support) | Preserve regional projection and movement while requiring specific evidence for hidden supports. |
+| [D77 Counting details](08-construction-and-details.md#d77-count-looks-assemblies-and-positions) | Count each qualifying look once and reconcile assemblies and visible positions across views. |
+| [D78 Component validation](08-construction-and-details.md#d78-validate-each-level-of-identification) | Evaluate detection, attribution, geometry, movement, construction and function independently. |
+
+### Chapter 13 — Materials and textiles
+
+| Decision | Agreed rule |
+|---|---|
+| [D79 Material dimensions](09-materials-and-textiles.md#d79-separate-the-dimensions-of-material-identity) | Separate substance, fiber, element, textile structure, named fabric, surface appearance, behavior, treatment, simulation and evidence. |
+| [D80 Material applications](09-materials-and-textiles.md#d80-locate-a-material-application-on-its-component) | Introduce material applications linked to components, regions, sides, layers and physical ownership. |
+| [D81 Fibers and blends](09-materials-and-textiles.md#d81-record-fibers-and-the-basis-of-each-percentage) | Classify fiber identity, chemistry, origin, manufacture, blend architecture and component-specific percentages independently. |
+| [D82 Elements and yarns](09-materials-and-textiles.md#d82-identify-yarns-and-other-material-elements) | Preserve filament, yarn, cord, strip, wire and other element structures and roles. |
+| [D83 Formation](09-materials-and-textiles.md#d83-classify-textile-formation-from-structural-evidence) | Classify woven, knitted, looped, braided, netted, nonwoven, felted and related formation methods through structural evidence. |
+| [D84 Composite materials](09-materials-and-textiles.md#d84-distinguish-composite-materials-from-worn-layers) | Separate material assemblies, openwork, constituent layers, integration and physically independent worn layers. |
+| [D85 Fabric names](09-materials-and-textiles.md#d85-retain-fabric-names-and-their-technical-meanings) | Maintain recognizable hierarchical fabric vocabulary with independent technical, commercial and appearance meanings. |
+| [D86 Other materials](09-materials-and-textiles.md#d86-describe-nontextile-and-mixed-materials) | Extend analysis to leather, fur, feathers, polymers, metal, glass, paper, biomaterials and unconventional assemblies across all objects. |
+| [D87 Texture and reflection](09-materials-and-textiles.md#d87-measure-texture-and-optical-appearance) | Record surface topography, texture, relief, pile, reflection, gloss, sparkle and iridescence independently. |
+| [D88 Transmission and openwork](09-materials-and-textiles.md#d88-separate-transmission-from-openings-and-exposure) | Separate physical continuity, transmission, openings, underlying visibility and exposure. |
+| [D89 Physical behavior](09-materials-and-textiles.md#d89-distinguish-garment-response-from-textile-properties) | Distinguish visible design effects, observed behavior, inferred tendencies and measured physical properties. |
+| [D90 Finishing](09-materials-and-textiles.md#d90-connect-finishing-operations-to-their-visible-effects) | Count a shared treatment operation once and link its substances, stages, applications and effects. |
+| [D91 Material simulation](09-materials-and-textiles.md#d91-record-material-simulation-and-substitution) | Preserve apparent identity, actual identity, simulation, substitution, representation and attributed intent. |
+| [D92 Material relationships](09-materials-and-textiles.md#d92-compare-material-placement-and-interaction) | Record material placement, relationships, repetition, contrast, interaction and multidimensional visual importance. |
+| [D93 Material prevalence](09-materials-and-textiles.md#d93-define-material-prevalence-and-diversity) | Establish distinct look, item, component, application, constituent, diversity and combination measures with explicit denominators. |
+| [D94 Visible coverage](09-materials-and-textiles.md#d94-measure-projected-coverage-and-openwork) | Separate projected footprint from material occupancy, underlying contributors and physical area. Weight eligible looks equally for standardized coverage. |
+| [D95 Recognition](09-materials-and-textiles.md#d95-match-identification-tasks-with-suitable-evidence) | Use evidence-specific recognition, component-level attribution and calibrated automation with explicit identification limits. |
+| [D96 Material validation](09-materials-and-textiles.md#d96-validate-material-claims-and-propagate-uncertainty) | Validate each identification and measurement task independently and propagate errors through D63–D68. |
+
+### Chapter 14 — Color and color relationships
+
+| Decision | Agreed rule |
+|---|---|
+| [D97 Color evidence](10-color.md#d97-identify-the-source-of-each-color-claim) | Keep image samples, perception, estimates, attributed descriptions, physical measurements and interpretation separate. |
+| [D98 Fashion vocabulary](10-color.md#d98-build-a-shared-fashion-color-vocabulary) | Use families, shades and modifiers alongside house names. Extend the vocabulary where the evidence supports it. |
+| [D99 Color dimensions](10-color.md#d99-distinguish-color-dimensions-and-meanings-of-neutral) | Preserve continuous chroma and distinct meanings of neutrality. Compare narrow and extended fashion-neutral definitions. |
+| [D100 Color systems](10-color.md#d100-preserve-color-values-and-reproducible-conversions) | Retain source values, profiles, conversion settings and the color difference formula appropriate to the task. |
+| [D101 Photographic variation](10-color.md#d101-control-photographic-variation-and-correction) | Identify capture limits, document any correction and test whether the conclusion survives source changes. |
+| [D102 Color regions](10-color.md#d102-define-color-regions-and-their-coverage) | Locate a color in a particular view and state, even when its physical owner is unknown. |
+| [D103 Roles and prominence](10-color.md#d103-separate-area-rank-from-color-role-and-prominence) | Distinguish ground, accent, area rank, measured ties, unresolved rankings and observer-supported prominence. |
+| [D104 Nested palettes](10-color.md#d104-compare-nested-palettes-within-the-look) | Compare clothing, all fashion objects and the entire styled appearance on the same view. |
+| [D105 Optical effects](10-color.md#d105-describe-surface-effects-on-color) | Trace reflected, transmitted and angle-dependent color without inferring material identity. |
+| [D106 Color in motion](10-color.md#d106-track-color-across-visible-states) | Distinguish a revealed region from changes in the apparent color of a tracked region. |
+| [D107 Color relationships](10-color.md#d107-measure-conventional-and-numerical-color-relationships) | Preserve conventional color relationships alongside measured distances and hue angles. |
+| [D108 Spatial composition](10-color.md#d108-trace-placement-and-color-boundaries) | Describe placement, boundaries, gradients, repetition and color blocking by region. |
+| [D109 Perception](10-color.md#d109-distinguish-visual-cues-from-observer-effects) | Measure contrast and placement as cues. Validate perceptual effects independently. |
+| [D110 Palette diversity](10-color.md#d110-measure-palette-composition-and-diversity) | Report prevalence, coverage, concentration, richness and continuous variation with explicit weights. |
+| [D111 Recurrence](10-color.md#d111-measure-recurrence-and-color-transformations) | Compare color recurrence, roles, location and palette similarity independently of design identity. |
+| [D112 Color change](10-color.md#d112-evaluate-color-change-within-and-across-shows) | Preserve source order and separate within-show changes from evidence of longitudinal trends. |
+| [D113 Extraction](10-color.md#d113-extract-colors-by-region-and-reconstruct-relationships) | Recover color by region, retaining small details and explicit source limitations. |
+| [D114 Color validation](10-color.md#d114-validate-color-judgments-and-abstention) | Test segmentation, naming, measurement, comparability and downstream conclusions separately. |
+
+### Chapter 15 — Prints, motifs and surface treatments
+
+| Decision | Agreed rule |
+|---|---|
+| [D115 Motif identity](11-motifs-and-surface-treatments.md#d115-distinguish-motifs-from-artworks-and-applications) | Preserve motif, instance, group, field, artwork, application and treatment as distinct entities. |
+| [D116 Motif families](11-motifs-and-surface-treatments.md#d116-classify-overlapping-motif-families) | Use hierarchical, overlapping motif vocabulary with conventional fashion terminology and measurable supporting features. |
+| [D117 Subject and rendering](11-motifs-and-surface-treatments.md#d117-describe-subject-and-rendering-separately) | Separate depicted subject from rendering, naturalism, fragmentation, distortion and source medium. |
+| [D118 Repetition](11-motifs-and-surface-treatments.md#d118-reconstruct-repeats-and-test-placement) | Separate motif recurrence, repeat geometry, direction, placement and documented engineering. |
+| [D119 Geometry](11-motifs-and-surface-treatments.md#d119-measure-motif-geometry-and-complexity) | Preserve continuous geometry, scale, spacing, orientation, density, symmetry, regularity and complexity. |
+| [D120 Field and ground](11-motifs-and-surface-treatments.md#d120-separate-patterned-fields-from-motif-coverage) | Distinguish patterned-field exposure, motif-mark coverage, ground, negative space and unresolved area. |
+| [D121 Placement](11-motifs-and-surface-treatments.md#d121-locate-motifs-relative-to-seams-and-the-body) | Record component, anatomical and compositional placement, with separate evidence for perceptual claims. |
+| [D122 Processes](11-motifs-and-surface-treatments.md#d122-identify-decorative-operations-and-substrates) | Record production as independently supported operations linked to a substrate and application. |
+| [D123 Ornament](11-motifs-and-surface-treatments.md#d123-measure-relief-and-structural-ornament) | Preserve embellishment identity, projection, attachment, volume, movement, structure and independence. |
+| [D124 Surface modification](11-motifs-and-surface-treatments.md#d124-distinguish-alteration-from-intent-and-history) | Separate surface modification, physical process, history and attributed intent. |
+| [D125 Artwork and variants](11-motifs-and-surface-treatments.md#d125-resolve-artwork-identity-and-design-variants) | Keep artwork and layout identities separate. A verified recoloring adds a colorway variant. |
+| [D126 Continuity and mixing](11-motifs-and-surface-treatments.md#d126-separate-matching-from-physical-continuity) | Separate matching, spatial continuity, coordination, mixing and physical continuity. |
+| [D127 Optical simulation](11-motifs-and-surface-treatments.md#d127-record-optical-effects-and-simulated-forms) | Record simulations and optical effects independently from physical identity and transformation mechanism. |
+| [D128 Motifs in motion](11-motifs-and-surface-treatments.md#d128-track-motifs-through-movement) | Track motif behavior, field exposure and whole-look transformation through movement. |
+| [D129 Pattern prevalence](11-motifs-and-surface-treatments.md#d129-measure-pattern-prevalence-and-design-diversity) | Report motif-based and structure-inclusive prevalence separately from abundance, area and design richness. |
+| [D130 Partial counts](11-motifs-and-surface-treatments.md#d130-count-partial-motifs-and-bound-uncertain-results) | Retain complete, centered, intersecting, partial and inferred counts. Prefer reliable center membership for local abundance. |
+| [D131 Motif inference](11-motifs-and-surface-treatments.md#d131-analyze-sequence-and-dependence-in-motif-research) | Apply D63–D68 to motif distribution, association, sequence, change and stability. |
+| [D132 Pattern validation](11-motifs-and-surface-treatments.md#d132-validate-pattern-analysis-at-each-stage) | Validate automation separately for detection, measurement, matching, movement, production and collection consequences. |
+
+### Chapter 16 — Styling and layering
+
+| Decision | Agreed rule |
+|---|---|
+| [D133 Styling](12-styling-and-layering.md#d133-treat-styling-as-an-independent-observation) | Establish styling as an independent dimension. Separate design, construction, capability, presentation, action, movement, effect and attributed intention. |
+| [D134 Visible strata](12-styling-and-layering.md#d134-distinguish-visible-strata-from-physical-items) | Maintain physical item, component, visible-stratum and material-depth distinctions. |
+| [D135 Regional relationships](12-styling-and-layering.md#d135-represent-regional-relationships-between-participants) | Represent participants and directional relationships by region and state. Reconcile inverses and repeated views. |
+| [D136 Layer depth](12-styling-and-layering.md#d136-measure-layering-depth-and-coverage) | Measure layering depth, coverage, exposure, overlap, length and distribution independently. |
+| [D137 Exposure](12-styling-and-layering.md#d137-distinguish-apparent-exposure-from-visible-skin) | Separate apparent exposure, visible skin, optical coverage, openings and simulated exposure. |
+| [D138 Sleeves and cuffs](12-styling-and-layering.md#d138-record-sleeve-and-cuff-presentation) | Classify sleeve and cuff presentation independently of construction and demonstrated manipulation. |
+| [D139 Tucking and placement](12-styling-and-layering.md#d139-trace-tucks-and-asymmetric-wearing) | Record tucking, collar position, neckline placement, shoulder coverage and asymmetric wearing by boundary and region. |
+| [D140 Worn configuration](12-styling-and-layering.md#d140-describe-worn-configurations-and-fastening-states) | Separate fastening mechanisms, engagement, edge arrangement, constraint, free components and configuration effects. |
+| [D141 Proportion](12-styling-and-layering.md#d141-measure-proportional-relationships-in-styling) | Classify proportional and silhouette relationships as styling characteristics. |
+| [D142 Coordination](12-styling-and-layering.md#d142-test-coordination-across-components) | Record color, material and motif coordination, contrast, repetition, scale variation and interruption. |
+| [D143 Bag presentation](12-styling-and-layering.md#d143-trace-bag-support-and-placement) | Establish bag support, position, interaction, combined carrying and silhouette contribution. |
+| [D144 Accessory relationships](12-styling-and-layering.md#d144-record-accessory-interactions-with-clothing-and-body) | Apply the relationship framework to belts, scarves, ties, jewelry, gloves, hats, hosiery, footwear and unconventional accessories. |
+| [D145 Repurposing](12-styling-and-layering.md#d145-distinguish-repurposing-from-physical-redesign) | Separate unconventional wearing, alternative roles, orientation, design transformation and styling transformation. |
+| [D146 Configuration changes](12-styling-and-layering.md#d146-separate-persistent-arrangements-from-changes-in-motion) | Analyze persistent configurations, recurring movement, temporary displacement and demonstrated changes through video. |
+| [D147 Interpretation](12-styling-and-layering.md#d147-separate-visible-composition-from-interpretation) | Maintain observable composition, fashion conventions and cultural interpretation as distinct levels. |
+| [D148 Opportunities](12-styling-and-layering.md#d148-define-opportunities-and-count-configurations) | Count qualifying pairs over eligible pairs. Separate prevalence by look, opportunity, participant, design and event rate. |
+| [D149 Relationship detection](12-styling-and-layering.md#d149-detect-relationships-with-unresolved-item-identities) | Allow relationship detection independently of exact object classification. |
+| [D150 Styling validation](12-styling-and-layering.md#d150-validate-styling-observations-and-their-consequences) | Validate detection, identity, relationships, configuration, movement, measurements and aggregation independently. |
+
 ## Status and history
+
+**14 December 2026 · Edition 3.** Eugenia approved construction and design details (D69–D78), materials and textiles (D79–D96), color (D97–D114), prints, motifs and surface treatments (D115–D132), and styling and layering (D133–D150). All prior IDs and their scope remain in force. The [casebook](05-visual-cases.md#matched-cases-across-chapters-1216) adds development examples. The four parallel research registers each contribute 18 decisions in their original order.
+
+| Research identifiers | Permanent identifiers | Reconciliation |
+|---|---|---|
+| D69–D78 | D69–D78 | Decimal discussion labels D72.1–D72.4 and D73.1–D73.5 are subsections. |
+| C13.01–C13.18 | D79–D96 | Preserve approved defaults and distinguish physical effects from the process and its visual representation. |
+| C14.01–C14.18 | D97–D114 | Compare narrow and extended neutral conventions. D103 separates a tie from unresolved ordering and perception. |
+| C15.01–C15.18 | D115–D132 | Link structural texture, motif, artwork and colorway without conflating their counts. |
+| C16.01–C16.18 | D133–D150 | Separate apparent and physical layering. D148 matches the numerator and denominator for each pair-based rate. |
 
 **14 December 2026 · Edition 2.** Eugenia approved Chapter 11 (D47–D62) and the shared statistical framework (D63–D68). This edition adds layer and composition analysis, movement, continuous measurement, validation criteria and guidance on the scope of statistical claims. It extends D41–D44 to continuous measurements and adds [visual cases](05-visual-cases.md#silhouette-fit-volume-and-proportions). D01–D46 retain their original definitions and numbers. No decision is superseded.
 
@@ -178,7 +313,12 @@ Each ID opens the relevant rule. The chapters give the reasoning, visual clues, 
 | D47–D57 | Yes | Visual vocabulary, layer and region boundaries, fit, volume, proportions, waist and length relationships | No implementation, inventory relabeling or independent adjudication of these cases |
 | D58–D62 | Yes | Measurement protocol, composition, motion, comparable evidence and five levels of validation | No calibrated thresholds, independent measurement study or automated acceptance results |
 | D63–D68 | Yes | Scope of inference, uncertainty, interpretation, method choice, multiple comparisons and equivalence | Worked examples are hypothetical. No statistical analysis of the pilot or validated model is claimed. |
+| D69–D78 | Yes | Component geometry, construction, visible treatments, use, counting and identification tests | Concealed construction and operation still need matched evidence. |
+| D79–D96 | Yes | Material, surface and behavior classifications with separate population and coverage measures | Physical tests, visual thresholds, any prominence index and the evidence standard for industry-wide fiber claims remain open. |
+| D97–D114 | Yes | Color evidence, region measurement, palettes, perception and change | No universal color-distance threshold or validated observer model. Fine shade claims require comparable evidence. |
+| D115–D132 | Yes | Motif identity, variants, techniques, partial counts, coverage and recurrence | Design matching, projected geometry, automated detection and category boundaries require independent checks. |
+| D133–D150 | Yes | Participants, wearing states, spatial relationships, transitions and eligible opportunities | No automated relationship acceptance or composite styling score. |
 
 **Validation record.** No independent benchmark result has been entered for this edition. The visual cases are teaching examples. Future results should identify the evaluated decision and feature, method revision, evidence, independent reference population, uncertainty and review cost. Record changes and supersession under D45, leaving the original reasoning traceable.
 
-**Scope of this edition.** Chapter 11 treats silhouette, fit, volume and proportions as research dimensions. Construction, materials, color and styling are covered where needed to identify objects and explain visible effects. More detailed classifications, comparable reference populations, numerical tolerances and calibrated performance remain open. The [software README](../README.md) describes the existing inventory. Its draft terms may differ from the accepted methodology.
+**Scope of this edition.** The method now covers construction, materials, color, motifs and styling through Chapter 16. Collection composition, sequence and analysis are the next research topic. This edition changes no software, inventory records or review status. The [software README](../README.md) describes the existing inventory. Its draft terms may differ from the accepted methodology.
