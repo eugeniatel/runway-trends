@@ -1,4 +1,4 @@
-# Runway inventory
+# Runway Trends
 
 A Python + SQLite workspace for asking multiple questions about the same collection. Requires Python 3.9 or later. Run commands from this folder. No package installation is needed for cataloging, manual review or reporting.
 

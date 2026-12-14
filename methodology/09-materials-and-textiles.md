@@ -948,7 +948,7 @@ Automated systems may identify fading, fraying, repeated relief and gloss. Valid
 
 **How often does fashion deliberately or effectively make one material appear to be another?**
 
-This is a particularly important research opportunity for Data-Fashion because material simulation can be a significant design decision even when its physical composition remains partially unknown.
+This is a particularly important research opportunity for Runway Trends because material simulation can be a significant design decision even when its physical composition remains partially unknown.
 
 ### Classifications
 
@@ -1445,7 +1445,7 @@ The research strongly supports a staged approach.
 
 ### Relevant computer vision research
 
-| Resource | Useful capability | Limitation for Data-Fashion |
+| Resource | Useful capability | Limitation for Runway Trends |
 |---|---|---|
 | [Fashionpedia, 2020](https://arxiv.org/abs/2004.12276) | Garment and component segmentation with localized fashion attributes | Requires extension for fine material structures and uncertainty |
 | [Describable Textures Dataset](https://www.robots.ox.ac.uk/~vgg/data/dtd/index.html) | Recognition of 47 describable texture categories | Texture-centric images differ from runway imagery |
