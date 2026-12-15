@@ -1,0 +1,4 @@
+interface:
+  display_name: "Runway Development"
+  short_description: "Develop and test the Runway Trends toolkit"
+  default_prompt: "Use $runway-development to implement the requested change, run isolated synthetic tests and report any remaining risks."

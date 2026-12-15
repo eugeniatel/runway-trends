@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fashion Methodology Research"
+  short_description: "Research runway features and record approved decisions"
+  default_prompt: "Use $fashion-methodology-research to develop the next runway research topic from our decision register and propose visual tests for discussion."

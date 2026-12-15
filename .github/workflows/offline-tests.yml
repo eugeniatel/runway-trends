@@ -1,0 +1,54 @@
+name: Offline tests
+
+"on": [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  synthetic:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            python: "3.9"
+          # Exercise the native ImageIO tests on macOS.
+          - os: macos-26
+            python: "3.15"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /runway.py
+            /label_search.py
+            /collect_vogue.py
+            /schema.sql
+            /runway_core/
+            /migrations/
+            /methodology/
+            /research/*.py
+            /research/*.sql
+            /tests/
+            /requirements-recognition.txt
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Run synthetic tests with the standard library
+        run: python -B -E -S -m unittest discover -s tests -t .
+      - name: Check a disposable database and command-line interfaces
+        shell: bash
+        run: |
+          db="$(mktemp -d)/smoke.sqlite"
+          python -B -E -S runway.py --db "$db" migrate
+          python -B -E -S -m runway_core.evidence example |
+            python -B -E -S -m runway_core.evidence --db "$db" intake -
+          python -B -E -S runway.py --db "$db" db-status > /dev/null
+          python -B -E -S runway.py --db "$db" run --help > /dev/null
+          for module in gallery photo recognition baseline; do
+            python -B -E -S -m "runway_core.$module" --help > /dev/null
+          done

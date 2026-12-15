@@ -2,3 +2,15 @@ __pycache__/
 *.pyc
 *.sqlite
 *.sqlite-*
+*.sqlite.sha256
+*.db
+*.db-*
+*.db.sha256
+/work/
+/backups/
+/.venv/
+*.onnx
+*.sqlite3
+*.sqlite3-*
+.env
+.env.local

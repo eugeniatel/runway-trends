@@ -1,0 +1,4 @@
+interface:
+  display_name: "Runway Analysis"
+  short_description: "Analyze runway evidence and compare collections"
+  default_prompt: "Use $runway-analysis to check the evidence for this collection comparison and show how unresolved cases affect the result."
